@@ -1,0 +1,2 @@
+ INFO Checking project configured at `/Users/julia/HSE/ОКТ/дз 6/task6_project/pyrefly.toml`
+ INFO 0 errors

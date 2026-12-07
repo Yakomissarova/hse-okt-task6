@@ -41,6 +41,8 @@ python -m pytest -q --ignore=tests/ru/hse/client/TestServerClientSystem.py
 - `docs/evidence/changes.diff` — полный diff выданных текстовых файлов.
 - `docs/evidence/original-test-assertions.json` — сравнение проверок всех 52 исходных тестовых методов.
 - `docs/evidence/input-integrity.json` — происхождение и хеши восстановленного сервера.
+- `docs/verification.md` — отдельная проверка корректности и комплектности.
+- `docs/evidence/clean/` — независимый полный прогон на распакованном архиве в новом окружении.
 - `docs/evidence/final/` — сохранённый локальный фактический отчёт финальной проверки; актуальный Actions artifact формируется заново на GitHub.
 
 ## GitHub Actions

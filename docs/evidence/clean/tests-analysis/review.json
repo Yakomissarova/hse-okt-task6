@@ -1,0 +1,1395 @@
+{
+  "raw_vulture_exit": 3,
+  "reviewed_vulture_exit": 0,
+  "raw_bandit_exit": 1,
+  "bandit_errors": [],
+  "reviewed_findings": [
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 33,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 34,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 49,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 50,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 57,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 58,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 59,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 62,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 63,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 64,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 65,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 68,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 70,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 71,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 72,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 20,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 35,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 36,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 37,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 44,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 64,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 67,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 73,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 76,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 87,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 104,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 107,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 108,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 111,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 114,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 121,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 142,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 145,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 148,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 151,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 154,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 162,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 181,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 184,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 191,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 211,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 214,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 217,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 220,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 223,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 230,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 251,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 254,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 257,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 260,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 263,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 277,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 280,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 283,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 286,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 297,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 300,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 303,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 306,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 317,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 320,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 323,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 326,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 343,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 346,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 349,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 352,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 355,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 369,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 372,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 375,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 378,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 381,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 395,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 398,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 401,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 404,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 407,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 414,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 438,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 441,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 444,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 447,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 450,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 27,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 30,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 33,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 57,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 58,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 61,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 64,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 67,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 99,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 102,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 105,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 121,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 124,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 127,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 152,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 153,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 156,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 188,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 189,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 192,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 195,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 198,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 229,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 232,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 235,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 250,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 253,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 256,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 279,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 280,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 283,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 286,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 289,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 321,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 324,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 327,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 339,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 21,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 36,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 37,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 52,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 70,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 77,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 100,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 107,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 130,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 138,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 160,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 163,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 166,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 173,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 186,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 189,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 190,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 197,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 216,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 228,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 249,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 252,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 259,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 283,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 286,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 287,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 20,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 42,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 47,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 77,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 80,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 95,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 124,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 127,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 134,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 154,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 161,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 185,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 192,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 223,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 226,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 233,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 271,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 286,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 308,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 323,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 355,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 362,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 385,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 388,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 391,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 398,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 423,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 430,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 460,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 467,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 495,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 498,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 505,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 541,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 556,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 579,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 582,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 597,
+      "rule": "B105",
+      "reason": "fixed synthetic credentials for local mocks, not a real account secret"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 629,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/support/server.py",
+      "line": 8,
+      "rule": "B404",
+      "reason": "owned local Java fixture; resolved executable, fixed JAR and argv, no shell"
+    },
+    {
+      "file": "tests/support/server.py",
+      "line": 73,
+      "rule": "B603",
+      "reason": "owned local Java fixture; resolved executable, fixed JAR and argv, no shell"
+    },
+    {
+      "file": "tests/test_ci_runner.py",
+      "line": 28,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_ci_runner.py",
+      "line": 29,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_ci_runner.py",
+      "line": 30,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_ci_runner.py",
+      "line": 31,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_ci_runner.py",
+      "line": 32,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_ci_runner.py",
+      "line": 43,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_ci_runner.py",
+      "line": 44,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_ci_runner.py",
+      "line": 56,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_ci_runner.py",
+      "line": 57,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_ci_runner.py",
+      "line": 68,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_ci_runner.py",
+      "line": 69,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 21,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 27,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 28,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 29,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 35,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 36,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 42,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 43,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 48,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 49,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 50,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 51,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 52,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 56,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 105,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 126,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 127,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 145,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 147,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 148,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 149,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 150,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 172,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 182,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 184,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 185,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 195,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 203,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 214,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 225,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 226,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    },
+    {
+      "file": "tests/test_regressions.py",
+      "line": 227,
+      "rule": "B101",
+      "reason": "pytest assertions are the test oracle, not production access checks"
+    }
+  ],
+  "unexpected_findings": []
+}
