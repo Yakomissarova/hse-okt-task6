@@ -1,0 +1,1234 @@
+FFFF..FFFF....FFFFFF...FFFFFFFFF..F.FFFFFFFF                             [100%]
+=================================== FAILURES ===================================
+_____________________ test_response_str_with_body[detail] ______________________
+
+body = 'detail'
+
+    @pytest.mark.parametrize("body", ["detail", 42, R(R.NOT_LOGGED)])
+    def test_response_str_with_body(body):
+>       assert str(R(R.UNDEFINED_ERROR, body)) == f"UNDEFINED ERROR[{body}]"
+
+tests/test_regressions.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <ru.hse.OperationResponse.OperationResponse object at 0x109d13500>
+
+    def __str__(self) -> str:
+        sb = self.code_to_error_message(self.code)
+        if self.body is not None:
+            sb += f"[{str(self.body)}]"
+>           return sb()
+E           TypeError: 'str' object is not callable
+
+src/ru/hse/OperationResponse.py:103: TypeError
+_______________________ test_response_str_with_body[42] ________________________
+
+body = 42
+
+    @pytest.mark.parametrize("body", ["detail", 42, R(R.NOT_LOGGED)])
+    def test_response_str_with_body(body):
+>       assert str(R(R.UNDEFINED_ERROR, body)) == f"UNDEFINED ERROR[{body}]"
+
+tests/test_regressions.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <ru.hse.OperationResponse.OperationResponse object at 0x109d13cb0>
+
+    def __str__(self) -> str:
+        sb = self.code_to_error_message(self.code)
+        if self.body is not None:
+            sb += f"[{str(self.body)}]"
+>           return sb()
+E           TypeError: 'str' object is not callable
+
+src/ru/hse/OperationResponse.py:103: TypeError
+______________________ test_response_str_with_body[body2] ______________________
+
+body = <ru.hse.OperationResponse.OperationResponse object at 0x10a5776e0>
+
+    @pytest.mark.parametrize("body", ["detail", 42, R(R.NOT_LOGGED)])
+    def test_response_str_with_body(body):
+>       assert str(R(R.UNDEFINED_ERROR, body)) == f"UNDEFINED ERROR[{body}]"
+
+tests/test_regressions.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <ru.hse.OperationResponse.OperationResponse object at 0x10a6afdd0>
+
+    def __str__(self) -> str:
+        sb = self.code_to_error_message(self.code)
+        if self.body is not None:
+            sb += f"[{str(self.body)}]"
+>           return sb()
+E           TypeError: 'str' object is not callable
+
+src/ru/hse/OperationResponse.py:103: TypeError
+_________________ test_exception_keeps_response_and_formats_it _________________
+
+    def test_exception_keeps_response_and_formats_it():
+        response = R(R.NO_MONEY, 12.0)
+        error = OperationException(response)
+        assert error.response is response
+>       assert str(error) == "NOT ENOUGH MONEYS ON BALANCE[12.0]"
+
+tests/test_regressions.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/ru/hse/OperationException.py:9: in __str__
+    return str(self.response)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <ru.hse.OperationResponse.OperationResponse object at 0x10a765b50>
+
+    def __str__(self) -> str:
+        sb = self.code_to_error_message(self.code)
+        if self.body is not None:
+            sb += f"[{str(self.body)}]"
+>           return sb()
+E           TypeError: 'str' object is not callable
+
+src/ru/hse/OperationResponse.py:103: TypeError
+______ test_malformed_response_is_reported_with_original_input[0|9|body] _______
+
+text = '0|9|body'
+
+    @pytest.mark.parametrize("text", ["oops", "-1", "0|9|body", "0|2|bad", "0|", "0|1"])
+    def test_malformed_response_is_reported_with_original_input(text):
+        response = R.from_string(text)
+        assert response.code == R.UNDEFINED_ERROR
+>       assert response.body == text
+E       AssertionError: assert '9|body' == '0|9|body'
+E         
+E         - 0|9|body
+E         ? --
+E         + 9|body
+
+tests/test_regressions.py:36: AssertionError
+_______ test_malformed_response_is_reported_with_original_input[0|2|bad] _______
+
+text = '0|2|bad'
+
+    @pytest.mark.parametrize("text", ["oops", "-1", "0|9|body", "0|2|bad", "0|", "0|1"])
+    def test_malformed_response_is_reported_with_original_input(text):
+        response = R.from_string(text)
+        assert response.code == R.UNDEFINED_ERROR
+>       assert response.body == text
+E       AssertionError: assert '2|bad' == '0|2|bad'
+E         
+E         - 0|2|bad
+E         ? --
+E         + 2|bad
+
+tests/test_regressions.py:36: AssertionError
+_________ test_malformed_response_is_reported_with_original_input[0|] __________
+
+text = '0|'
+
+    @pytest.mark.parametrize("text", ["oops", "-1", "0|9|body", "0|2|bad", "0|", "0|1"])
+    def test_malformed_response_is_reported_with_original_input(text):
+        response = R.from_string(text)
+        assert response.code == R.UNDEFINED_ERROR
+>       assert response.body == text
+E       AssertionError: assert '' == '0|'
+E         
+E         - 0|
+
+tests/test_regressions.py:36: AssertionError
+_________ test_malformed_response_is_reported_with_original_input[0|1] _________
+
+text = '0|1'
+
+    @pytest.mark.parametrize("text", ["oops", "-1", "0|9|body", "0|2|bad", "0|", "0|1"])
+    def test_malformed_response_is_reported_with_original_input(text):
+        response = R.from_string(text)
+        assert response.code == R.UNDEFINED_ERROR
+>       assert response.body == text
+E       AssertionError: assert '1' == '0|1'
+E         
+E         - 0|1
+E         + 1
+
+tests/test_regressions.py:36: AssertionError
+_ test_api_keeps_endpoint_payload_tls_and_timeout[withdraw-args0-/account/withdraw-payload0] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a6aff80>
+method = 'withdraw', args = ('alice', 7, 2.0), endpoint = '/account/withdraw'
+payload = {'amount': 2.0, 'login': 'alice', 'session': 7}
+
+    @pytest.mark.parametrize(
+        "method,args,endpoint,payload",
+        [
+            (
+                "withdraw",
+                ("alice", 7, 2.0),
+                "/account/withdraw",
+                {"login": "alice", "session": 7, "amount": 2.0},
+            ),
+            (
+                "deposit",
+                ("alice", 7, 2.0),
+                "/account/deposit",
+                {"login": "alice", "session": 7, "amount": 2.0},
+            ),
+            (
+                "get_balance",
+                ("alice", 7),
+                "/account/balance",
+                {"login": "alice", "session": 7},
+            ),
+            (
+                "register",
+                ("alice", "synthetic"),
+                "/register",
+                {"login": "alice", "password": "synthetic"},
+            ),
+            (
+                "login",
+                ("alice", "synthetic"),
+                "/login",
+                {"login": "alice", "password": "synthetic"},
+            ),
+            ("logout", ("alice", 7), "/account/logout", {"login": "alice", "session": 7}),
+        ],
+    )
+    def test_api_keeps_endpoint_payload_tls_and_timeout(
+        monkeypatch, method, args, endpoint, payload
+    ):
+        http = Mock()
+        http.return_value = SimpleNamespace(text="0", raise_for_status=lambda: None)
+        monkeypatch.setattr(requests, "post", http)
+        response = getattr(ApiClient("https://bank.example/"), method)(*args)
+>       assert response.code == R.SUCCEED
+E       assert 5 == 0
+E        +  where 5 = <ru.hse.OperationResponse.OperationResponse object at 0x10a616900>.code
+E        +  and   0 = R.SUCCEED
+
+tests/test_regressions.py:105: AssertionError
+_ test_api_keeps_endpoint_payload_tls_and_timeout[deposit-args1-/account/deposit-payload1] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a6af4d0>
+method = 'deposit', args = ('alice', 7, 2.0), endpoint = '/account/deposit'
+payload = {'amount': 2.0, 'login': 'alice', 'session': 7}
+
+    @pytest.mark.parametrize(
+        "method,args,endpoint,payload",
+        [
+            (
+                "withdraw",
+                ("alice", 7, 2.0),
+                "/account/withdraw",
+                {"login": "alice", "session": 7, "amount": 2.0},
+            ),
+            (
+                "deposit",
+                ("alice", 7, 2.0),
+                "/account/deposit",
+                {"login": "alice", "session": 7, "amount": 2.0},
+            ),
+            (
+                "get_balance",
+                ("alice", 7),
+                "/account/balance",
+                {"login": "alice", "session": 7},
+            ),
+            (
+                "register",
+                ("alice", "synthetic"),
+                "/register",
+                {"login": "alice", "password": "synthetic"},
+            ),
+            (
+                "login",
+                ("alice", "synthetic"),
+                "/login",
+                {"login": "alice", "password": "synthetic"},
+            ),
+            ("logout", ("alice", 7), "/account/logout", {"login": "alice", "session": 7}),
+        ],
+    )
+    def test_api_keeps_endpoint_payload_tls_and_timeout(
+        monkeypatch, method, args, endpoint, payload
+    ):
+        http = Mock()
+        http.return_value = SimpleNamespace(text="0", raise_for_status=lambda: None)
+        monkeypatch.setattr(requests, "post", http)
+        response = getattr(ApiClient("https://bank.example/"), method)(*args)
+        assert response.code == R.SUCCEED
+>       http.assert_called_once_with(
+            f"https://bank.example{endpoint}",
+            json=payload,
+            headers={"Content-Type": "application/json"},
+            timeout=(3.05, 10.0),
+            verify=True,
+        )
+
+tests/test_regressions.py:106: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../../../../.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py:961: in assert_called_once_with
+    return self.assert_called_with(*args, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Mock id='4469748560'>, args = ('https://bank.example/account/deposit',)
+kwargs = {'headers': {'Content-Type': 'application/json'}, 'json': {'amount': 2.0, 'login': 'alice', 'session': 7}, 'timeout': (3.05, 10.0), 'verify': True}
+expected = call('https://bank.example/account/deposit', json={'login': 'alice', 'session': 7, 'amount': 2.0}, headers={'Content-Type': 'application/json'}, timeout=(3.05, 10.0), verify=True)
+actual = call('https://bank.example//account/deposit', json={'login': 'alice', 'session': 7, 'amount': 2.0}, headers={'Content-Type': 'application/json'}, verify=False)
+_error_message = <function NonCallableMock.assert_called_with.<locals>._error_message at 0x10a6eccc0>
+cause = None
+
+    def assert_called_with(self, /, *args, **kwargs):
+        """assert that the last call was made with the specified arguments.
+    
+        Raises an AssertionError if the args and keyword args passed in are
+        different to the last call to the mock."""
+        if self.call_args is None:
+            expected = self._format_mock_call_signature(args, kwargs)
+            actual = 'not called.'
+            error_message = ('expected call not found.\nExpected: %s\n  Actual: %s'
+                    % (expected, actual))
+            raise AssertionError(error_message)
+    
+        def _error_message():
+            msg = self._format_mock_failure_message(args, kwargs)
+            return msg
+        expected = self._call_matcher(_Call((args, kwargs), two=True))
+        actual = self._call_matcher(self.call_args)
+        if actual != expected:
+            cause = expected if isinstance(expected, Exception) else None
+>           raise AssertionError(_error_message()) from cause
+E           AssertionError: expected call not found.
+E           Expected: mock('https://bank.example/account/deposit', json={'login': 'alice', 'session': 7, 'amount': 2.0}, headers={'Content-Type': 'application/json'}, timeout=(3.05, 10.0), verify=True)
+E             Actual: mock('https://bank.example//account/deposit', json={'login': 'alice', 'session': 7, 'amount': 2.0}, headers={'Content-Type': 'application/json'}, verify=False)
+
+../../../../.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py:949: AssertionError
+_ test_api_keeps_endpoint_payload_tls_and_timeout[get_balance-args2-/account/balance-payload2] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a7658e0>
+method = 'get_balance', args = ('alice', 7), endpoint = '/account/balance'
+payload = {'login': 'alice', 'session': 7}
+
+    @pytest.mark.parametrize(
+        "method,args,endpoint,payload",
+        [
+            (
+                "withdraw",
+                ("alice", 7, 2.0),
+                "/account/withdraw",
+                {"login": "alice", "session": 7, "amount": 2.0},
+            ),
+            (
+                "deposit",
+                ("alice", 7, 2.0),
+                "/account/deposit",
+                {"login": "alice", "session": 7, "amount": 2.0},
+            ),
+            (
+                "get_balance",
+                ("alice", 7),
+                "/account/balance",
+                {"login": "alice", "session": 7},
+            ),
+            (
+                "register",
+                ("alice", "synthetic"),
+                "/register",
+                {"login": "alice", "password": "synthetic"},
+            ),
+            (
+                "login",
+                ("alice", "synthetic"),
+                "/login",
+                {"login": "alice", "password": "synthetic"},
+            ),
+            ("logout", ("alice", 7), "/account/logout", {"login": "alice", "session": 7}),
+        ],
+    )
+    def test_api_keeps_endpoint_payload_tls_and_timeout(
+        monkeypatch, method, args, endpoint, payload
+    ):
+        http = Mock()
+        http.return_value = SimpleNamespace(text="0", raise_for_status=lambda: None)
+        monkeypatch.setattr(requests, "post", http)
+        response = getattr(ApiClient("https://bank.example/"), method)(*args)
+        assert response.code == R.SUCCEED
+>       http.assert_called_once_with(
+            f"https://bank.example{endpoint}",
+            json=payload,
+            headers={"Content-Type": "application/json"},
+            timeout=(3.05, 10.0),
+            verify=True,
+        )
+
+tests/test_regressions.py:106: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../../../../.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py:961: in assert_called_once_with
+    return self.assert_called_with(*args, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Mock id='4470504144'>, args = ('https://bank.example/account/balance',)
+kwargs = {'headers': {'Content-Type': 'application/json'}, 'json': {'login': 'alice', 'session': 7}, 'timeout': (3.05, 10.0), 'verify': True}
+expected = call('https://bank.example/account/balance', json={'login': 'alice', 'session': 7}, headers={'Content-Type': 'application/json'}, timeout=(3.05, 10.0), verify=True)
+actual = call('https://bank.example//account/balance', json={'login': 'alice', 'session': 7}, headers={'Content-Type': 'application/json'})
+_error_message = <function NonCallableMock.assert_called_with.<locals>._error_message at 0x10a6ecf40>
+cause = None
+
+    def assert_called_with(self, /, *args, **kwargs):
+        """assert that the last call was made with the specified arguments.
+    
+        Raises an AssertionError if the args and keyword args passed in are
+        different to the last call to the mock."""
+        if self.call_args is None:
+            expected = self._format_mock_call_signature(args, kwargs)
+            actual = 'not called.'
+            error_message = ('expected call not found.\nExpected: %s\n  Actual: %s'
+                    % (expected, actual))
+            raise AssertionError(error_message)
+    
+        def _error_message():
+            msg = self._format_mock_failure_message(args, kwargs)
+            return msg
+        expected = self._call_matcher(_Call((args, kwargs), two=True))
+        actual = self._call_matcher(self.call_args)
+        if actual != expected:
+            cause = expected if isinstance(expected, Exception) else None
+>           raise AssertionError(_error_message()) from cause
+E           AssertionError: expected call not found.
+E           Expected: mock('https://bank.example/account/balance', json={'login': 'alice', 'session': 7}, headers={'Content-Type': 'application/json'}, timeout=(3.05, 10.0), verify=True)
+E             Actual: mock('https://bank.example//account/balance', json={'login': 'alice', 'session': 7}, headers={'Content-Type': 'application/json'})
+
+../../../../.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py:949: AssertionError
+_ test_api_keeps_endpoint_payload_tls_and_timeout[register-args3-/register-payload3] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a766e40>
+method = 'register', args = ('alice', 'synthetic'), endpoint = '/register'
+payload = {'login': 'alice', 'password': 'synthetic'}
+
+    @pytest.mark.parametrize(
+        "method,args,endpoint,payload",
+        [
+            (
+                "withdraw",
+                ("alice", 7, 2.0),
+                "/account/withdraw",
+                {"login": "alice", "session": 7, "amount": 2.0},
+            ),
+            (
+                "deposit",
+                ("alice", 7, 2.0),
+                "/account/deposit",
+                {"login": "alice", "session": 7, "amount": 2.0},
+            ),
+            (
+                "get_balance",
+                ("alice", 7),
+                "/account/balance",
+                {"login": "alice", "session": 7},
+            ),
+            (
+                "register",
+                ("alice", "synthetic"),
+                "/register",
+                {"login": "alice", "password": "synthetic"},
+            ),
+            (
+                "login",
+                ("alice", "synthetic"),
+                "/login",
+                {"login": "alice", "password": "synthetic"},
+            ),
+            ("logout", ("alice", 7), "/account/logout", {"login": "alice", "session": 7}),
+        ],
+    )
+    def test_api_keeps_endpoint_payload_tls_and_timeout(
+        monkeypatch, method, args, endpoint, payload
+    ):
+        http = Mock()
+        http.return_value = SimpleNamespace(text="0", raise_for_status=lambda: None)
+        monkeypatch.setattr(requests, "post", http)
+        response = getattr(ApiClient("https://bank.example/"), method)(*args)
+        assert response.code == R.SUCCEED
+>       http.assert_called_once_with(
+            f"https://bank.example{endpoint}",
+            json=payload,
+            headers={"Content-Type": "application/json"},
+            timeout=(3.05, 10.0),
+            verify=True,
+        )
+
+tests/test_regressions.py:106: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../../../../.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py:961: in assert_called_once_with
+    return self.assert_called_with(*args, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Mock id='4470502848'>, args = ('https://bank.example/register',)
+kwargs = {'headers': {'Content-Type': 'application/json'}, 'json': {'login': 'alice', 'password': 'synthetic'}, 'timeout': (3.05, 10.0), 'verify': True}
+expected = call('https://bank.example/register', json={'login': 'alice', 'password': 'synthetic'}, headers={'Content-Type': 'application/json'}, timeout=(3.05, 10.0), verify=True)
+actual = call('https://bank.example//register', json={'login': 'alice', 'password': 'synthetic'}, headers={'Content-Type': 'application/json'})
+_error_message = <function NonCallableMock.assert_called_with.<locals>._error_message at 0x10a6ee700>
+cause = None
+
+    def assert_called_with(self, /, *args, **kwargs):
+        """assert that the last call was made with the specified arguments.
+    
+        Raises an AssertionError if the args and keyword args passed in are
+        different to the last call to the mock."""
+        if self.call_args is None:
+            expected = self._format_mock_call_signature(args, kwargs)
+            actual = 'not called.'
+            error_message = ('expected call not found.\nExpected: %s\n  Actual: %s'
+                    % (expected, actual))
+            raise AssertionError(error_message)
+    
+        def _error_message():
+            msg = self._format_mock_failure_message(args, kwargs)
+            return msg
+        expected = self._call_matcher(_Call((args, kwargs), two=True))
+        actual = self._call_matcher(self.call_args)
+        if actual != expected:
+            cause = expected if isinstance(expected, Exception) else None
+>           raise AssertionError(_error_message()) from cause
+E           AssertionError: expected call not found.
+E           Expected: mock('https://bank.example/register', json={'login': 'alice', 'password': 'synthetic'}, headers={'Content-Type': 'application/json'}, timeout=(3.05, 10.0), verify=True)
+E             Actual: mock('https://bank.example//register', json={'login': 'alice', 'password': 'synthetic'}, headers={'Content-Type': 'application/json'})
+
+../../../../.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py:949: AssertionError
+_ test_api_keeps_endpoint_payload_tls_and_timeout[login-args4-/login-payload4] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a7673e0>
+method = 'login', args = ('alice', 'synthetic'), endpoint = '/login'
+payload = {'login': 'alice', 'password': 'synthetic'}
+
+    @pytest.mark.parametrize(
+        "method,args,endpoint,payload",
+        [
+            (
+                "withdraw",
+                ("alice", 7, 2.0),
+                "/account/withdraw",
+                {"login": "alice", "session": 7, "amount": 2.0},
+            ),
+            (
+                "deposit",
+                ("alice", 7, 2.0),
+                "/account/deposit",
+                {"login": "alice", "session": 7, "amount": 2.0},
+            ),
+            (
+                "get_balance",
+                ("alice", 7),
+                "/account/balance",
+                {"login": "alice", "session": 7},
+            ),
+            (
+                "register",
+                ("alice", "synthetic"),
+                "/register",
+                {"login": "alice", "password": "synthetic"},
+            ),
+            (
+                "login",
+                ("alice", "synthetic"),
+                "/login",
+                {"login": "alice", "password": "synthetic"},
+            ),
+            ("logout", ("alice", 7), "/account/logout", {"login": "alice", "session": 7}),
+        ],
+    )
+    def test_api_keeps_endpoint_payload_tls_and_timeout(
+        monkeypatch, method, args, endpoint, payload
+    ):
+        http = Mock()
+        http.return_value = SimpleNamespace(text="0", raise_for_status=lambda: None)
+        monkeypatch.setattr(requests, "post", http)
+        response = getattr(ApiClient("https://bank.example/"), method)(*args)
+        assert response.code == R.SUCCEED
+>       http.assert_called_once_with(
+            f"https://bank.example{endpoint}",
+            json=payload,
+            headers={"Content-Type": "application/json"},
+            timeout=(3.05, 10.0),
+            verify=True,
+        )
+
+tests/test_regressions.py:106: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../../../../.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py:961: in assert_called_once_with
+    return self.assert_called_with(*args, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Mock id='4470499584'>, args = ('https://bank.example/login',)
+kwargs = {'headers': {'Content-Type': 'application/json'}, 'json': {'login': 'alice', 'password': 'synthetic'}, 'timeout': (3.05, 10.0), 'verify': True}
+expected = call('https://bank.example/login', json={'login': 'alice', 'password': 'synthetic'}, headers={'Content-Type': 'application/json'}, timeout=(3.05, 10.0), verify=True)
+actual = call('https://bank.example//login', json={'login': 'alice', 'password': 'synthetic'}, headers={'Content-Type': 'application/json'})
+_error_message = <function NonCallableMock.assert_called_with.<locals>._error_message at 0x10a6eeca0>
+cause = None
+
+    def assert_called_with(self, /, *args, **kwargs):
+        """assert that the last call was made with the specified arguments.
+    
+        Raises an AssertionError if the args and keyword args passed in are
+        different to the last call to the mock."""
+        if self.call_args is None:
+            expected = self._format_mock_call_signature(args, kwargs)
+            actual = 'not called.'
+            error_message = ('expected call not found.\nExpected: %s\n  Actual: %s'
+                    % (expected, actual))
+            raise AssertionError(error_message)
+    
+        def _error_message():
+            msg = self._format_mock_failure_message(args, kwargs)
+            return msg
+        expected = self._call_matcher(_Call((args, kwargs), two=True))
+        actual = self._call_matcher(self.call_args)
+        if actual != expected:
+            cause = expected if isinstance(expected, Exception) else None
+>           raise AssertionError(_error_message()) from cause
+E           AssertionError: expected call not found.
+E           Expected: mock('https://bank.example/login', json={'login': 'alice', 'password': 'synthetic'}, headers={'Content-Type': 'application/json'}, timeout=(3.05, 10.0), verify=True)
+E             Actual: mock('https://bank.example//login', json={'login': 'alice', 'password': 'synthetic'}, headers={'Content-Type': 'application/json'})
+
+../../../../.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py:949: AssertionError
+_ test_api_keeps_endpoint_payload_tls_and_timeout[logout-args5-/account/logout-payload5] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a7051f0>
+method = 'logout', args = ('alice', 7), endpoint = '/account/logout'
+payload = {'login': 'alice', 'session': 7}
+
+    @pytest.mark.parametrize(
+        "method,args,endpoint,payload",
+        [
+            (
+                "withdraw",
+                ("alice", 7, 2.0),
+                "/account/withdraw",
+                {"login": "alice", "session": 7, "amount": 2.0},
+            ),
+            (
+                "deposit",
+                ("alice", 7, 2.0),
+                "/account/deposit",
+                {"login": "alice", "session": 7, "amount": 2.0},
+            ),
+            (
+                "get_balance",
+                ("alice", 7),
+                "/account/balance",
+                {"login": "alice", "session": 7},
+            ),
+            (
+                "register",
+                ("alice", "synthetic"),
+                "/register",
+                {"login": "alice", "password": "synthetic"},
+            ),
+            (
+                "login",
+                ("alice", "synthetic"),
+                "/login",
+                {"login": "alice", "password": "synthetic"},
+            ),
+            ("logout", ("alice", 7), "/account/logout", {"login": "alice", "session": 7}),
+        ],
+    )
+    def test_api_keeps_endpoint_payload_tls_and_timeout(
+        monkeypatch, method, args, endpoint, payload
+    ):
+        http = Mock()
+        http.return_value = SimpleNamespace(text="0", raise_for_status=lambda: None)
+        monkeypatch.setattr(requests, "post", http)
+        response = getattr(ApiClient("https://bank.example/"), method)(*args)
+        assert response.code == R.SUCCEED
+>       http.assert_called_once_with(
+            f"https://bank.example{endpoint}",
+            json=payload,
+            headers={"Content-Type": "application/json"},
+            timeout=(3.05, 10.0),
+            verify=True,
+        )
+
+tests/test_regressions.py:106: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../../../../.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py:961: in assert_called_once_with
+    return self.assert_called_with(*args, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Mock id='4470098400'>, args = ('https://bank.example/account/logout',)
+kwargs = {'headers': {'Content-Type': 'application/json'}, 'json': {'login': 'alice', 'session': 7}, 'timeout': (3.05, 10.0), 'verify': True}
+expected = call('https://bank.example/account/logout', json={'login': 'alice', 'session': 7}, headers={'Content-Type': 'application/json'}, timeout=(3.05, 10.0), verify=True)
+actual = call('https://bank.example//account/logout', json={'login': 'alice', 'session': 7}, headers={'Content-Type': 'application/json'})
+_error_message = <function NonCallableMock.assert_called_with.<locals>._error_message at 0x10a6eefc0>
+cause = None
+
+    def assert_called_with(self, /, *args, **kwargs):
+        """assert that the last call was made with the specified arguments.
+    
+        Raises an AssertionError if the args and keyword args passed in are
+        different to the last call to the mock."""
+        if self.call_args is None:
+            expected = self._format_mock_call_signature(args, kwargs)
+            actual = 'not called.'
+            error_message = ('expected call not found.\nExpected: %s\n  Actual: %s'
+                    % (expected, actual))
+            raise AssertionError(error_message)
+    
+        def _error_message():
+            msg = self._format_mock_failure_message(args, kwargs)
+            return msg
+        expected = self._call_matcher(_Call((args, kwargs), two=True))
+        actual = self._call_matcher(self.call_args)
+        if actual != expected:
+            cause = expected if isinstance(expected, Exception) else None
+>           raise AssertionError(_error_message()) from cause
+E           AssertionError: expected call not found.
+E           Expected: mock('https://bank.example/account/logout', json={'login': 'alice', 'session': 7}, headers={'Content-Type': 'application/json'}, timeout=(3.05, 10.0), verify=True)
+E             Actual: mock('https://bank.example//account/logout', json={'login': 'alice', 'session': 7}, headers={'Content-Type': 'application/json'})
+
+../../../../.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py:949: AssertionError
+______________ test_ping_rejects_untrusted_host_before_launch[-c] ______________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a706300>
+host = '-c'
+
+    @pytest.mark.parametrize("host", ["-c", "x;touch owned", "$(id)", "a b", "", "a..b"])
+    def test_ping_rejects_untrusted_host_before_launch(monkeypatch, host):
+        launch = Mock()
+        monkeypatch.setattr("ru.hse.client.ApiClient.subprocess.run", launch)
+>       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests/test_regressions.py:134: Failed
+----------------------------- Captured stderr call -----------------------------
+ping: option requires an argument -- c
+usage: ping [-AaDdfnoQqRrv] [-c count] [-G sweepmaxsize]
+            [-g sweepminsize] [-h sweepincrsize] [-i wait]
+            [-l preload] [-M mask | time] [-m ttl] [-p pattern]
+            [-S src_addr] [-s packetsize] [-t timeout][-W waittime]
+            [-z tos] host
+       ping [-AaDdfLnoQqRrv] [-c count] [-I iface] [-i wait]
+            [-l preload] [-M mask | time] [-m ttl] [-p pattern] [-S src_addr]
+            [-s packetsize] [-T ttl] [-t timeout] [-W waittime]
+            [-z tos] mcast-group
+Apple specific options (to be specified before mcast-group or host like all options)
+            -b boundif           # bind the socket to the interface
+            -k traffic_class     # set traffic class socket option
+            -K net_service_type  # set traffic class socket options
+            --apple-connect       # call connect(2) in the socket
+            --apple-time          # display current time
+________ test_ping_rejects_untrusted_host_before_launch[x;touch owned] _________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a764410>
+host = 'x;touch owned'
+
+    @pytest.mark.parametrize("host", ["-c", "x;touch owned", "$(id)", "a b", "", "a..b"])
+    def test_ping_rejects_untrusted_host_before_launch(monkeypatch, host):
+        launch = Mock()
+        monkeypatch.setattr("ru.hse.client.ApiClient.subprocess.run", launch)
+>       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests/test_regressions.py:134: Failed
+----------------------------- Captured stderr call -----------------------------
+ping: cannot resolve x: Unknown host
+____________ test_ping_rejects_untrusted_host_before_launch[$(id)] _____________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a767620>
+host = '$(id)'
+
+    @pytest.mark.parametrize("host", ["-c", "x;touch owned", "$(id)", "a b", "", "a..b"])
+    def test_ping_rejects_untrusted_host_before_launch(monkeypatch, host):
+        launch = Mock()
+        monkeypatch.setattr("ru.hse.client.ApiClient.subprocess.run", launch)
+>       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests/test_regressions.py:134: Failed
+----------------------------- Captured stderr call -----------------------------
+usage: ping [-AaDdfnoQqRrv] [-c count] [-G sweepmaxsize]
+            [-g sweepminsize] [-h sweepincrsize] [-i wait]
+            [-l preload] [-M mask | time] [-m ttl] [-p pattern]
+            [-S src_addr] [-s packetsize] [-t timeout][-W waittime]
+            [-z tos] host
+       ping [-AaDdfLnoQqRrv] [-c count] [-I iface] [-i wait]
+            [-l preload] [-M mask | time] [-m ttl] [-p pattern] [-S src_addr]
+            [-s packetsize] [-T ttl] [-t timeout] [-W waittime]
+            [-z tos] mcast-group
+Apple specific options (to be specified before mcast-group or host like all options)
+            -b boundif           # bind the socket to the interface
+            -k traffic_class     # set traffic class socket option
+            -K net_service_type  # set traffic class socket options
+            --apple-connect       # call connect(2) in the socket
+            --apple-time          # display current time
+_____________ test_ping_rejects_untrusted_host_before_launch[a b] ______________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a765160>
+host = 'a b'
+
+    @pytest.mark.parametrize("host", ["-c", "x;touch owned", "$(id)", "a b", "", "a..b"])
+    def test_ping_rejects_untrusted_host_before_launch(monkeypatch, host):
+        launch = Mock()
+        monkeypatch.setattr("ru.hse.client.ApiClient.subprocess.run", launch)
+>       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests/test_regressions.py:134: Failed
+----------------------------- Captured stderr call -----------------------------
+usage: ping [-AaDdfnoQqRrv] [-c count] [-G sweepmaxsize]
+            [-g sweepminsize] [-h sweepincrsize] [-i wait]
+            [-l preload] [-M mask | time] [-m ttl] [-p pattern]
+            [-S src_addr] [-s packetsize] [-t timeout][-W waittime]
+            [-z tos] host
+       ping [-AaDdfLnoQqRrv] [-c count] [-I iface] [-i wait]
+            [-l preload] [-M mask | time] [-m ttl] [-p pattern] [-S src_addr]
+            [-s packetsize] [-T ttl] [-t timeout] [-W waittime]
+            [-z tos] mcast-group
+Apple specific options (to be specified before mcast-group or host like all options)
+            -b boundif           # bind the socket to the interface
+            -k traffic_class     # set traffic class socket option
+            -K net_service_type  # set traffic class socket options
+            --apple-connect       # call connect(2) in the socket
+            --apple-time          # display current time
+_______________ test_ping_rejects_untrusted_host_before_launch[] _______________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a764fe0>, host = ''
+
+    @pytest.mark.parametrize("host", ["-c", "x;touch owned", "$(id)", "a b", "", "a..b"])
+    def test_ping_rejects_untrusted_host_before_launch(monkeypatch, host):
+        launch = Mock()
+        monkeypatch.setattr("ru.hse.client.ApiClient.subprocess.run", launch)
+>       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests/test_regressions.py:134: Failed
+----------------------------- Captured stderr call -----------------------------
+usage: ping [-AaDdfnoQqRrv] [-c count] [-G sweepmaxsize]
+            [-g sweepminsize] [-h sweepincrsize] [-i wait]
+            [-l preload] [-M mask | time] [-m ttl] [-p pattern]
+            [-S src_addr] [-s packetsize] [-t timeout][-W waittime]
+            [-z tos] host
+       ping [-AaDdfLnoQqRrv] [-c count] [-I iface] [-i wait]
+            [-l preload] [-M mask | time] [-m ttl] [-p pattern] [-S src_addr]
+            [-s packetsize] [-T ttl] [-t timeout] [-W waittime]
+            [-z tos] mcast-group
+Apple specific options (to be specified before mcast-group or host like all options)
+            -b boundif           # bind the socket to the interface
+            -k traffic_class     # set traffic class socket option
+            -K net_service_type  # set traffic class socket options
+            --apple-connect       # call connect(2) in the socket
+            --apple-time          # display current time
+_____________ test_ping_rejects_untrusted_host_before_launch[a..b] _____________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a6ade20>
+host = 'a..b'
+
+    @pytest.mark.parametrize("host", ["-c", "x;touch owned", "$(id)", "a b", "", "a..b"])
+    def test_ping_rejects_untrusted_host_before_launch(monkeypatch, host):
+        launch = Mock()
+        monkeypatch.setattr("ru.hse.client.ApiClient.subprocess.run", launch)
+>       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests/test_regressions.py:134: Failed
+----------------------------- Captured stderr call -----------------------------
+ping: cannot resolve a..b: Unknown host
+___________ test_ping_uses_absolute_executable_argv_and_retry_count ____________
+
+name = 'ru.hse.client.ApiClient.shutil'
+
+    def resolve(name: str) -> object:
+        # Simplified from zope.dottedname.
+        parts = name.split(".")
+    
+        used = parts.pop(0)
+        found: object = __import__(used)
+        for part in parts:
+            used += "." + part
+            try:
+                found = getattr(found, part)
+            except AttributeError:
+                pass
+            else:
+                continue
+            # We use explicit un-nesting of the handling block in order
+            # to avoid nested exceptions.
+            try:
+>               __import__(used)
+E               ModuleNotFoundError: No module named 'ru.hse.client.ApiClient.shutil'; 'ru.hse.client.ApiClient' is not a package
+
+../task6_project/.venv/lib/python3.12/site-packages/_pytest/monkeypatch.py:78: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a704fe0>
+
+    def test_ping_uses_absolute_executable_argv_and_retry_count(monkeypatch):
+>       monkeypatch.setattr(
+            "ru.hse.client.ApiClient.shutil.which", lambda name: "/usr/bin/ping"
+        )
+
+tests/test_regressions.py:140: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../task6_project/.venv/lib/python3.12/site-packages/_pytest/monkeypatch.py:103: in derive_importpath
+    target = resolve(module)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+name = 'ru.hse.client.ApiClient.shutil'
+
+    def resolve(name: str) -> object:
+        # Simplified from zope.dottedname.
+        parts = name.split(".")
+    
+        used = parts.pop(0)
+        found: object = __import__(used)
+        for part in parts:
+            used += "." + part
+            try:
+                found = getattr(found, part)
+            except AttributeError:
+                pass
+            else:
+                continue
+            # We use explicit un-nesting of the handling block in order
+            # to avoid nested exceptions.
+            try:
+                __import__(used)
+            except ImportError as ex:
+                expected = str(ex).split()[-1]
+                if expected == used:
+                    raise
+                else:
+>                   raise ImportError(f"import error in {used}: {ex}") from ex
+E                   ImportError: import error in ru.hse.client.ApiClient.shutil: No module named 'ru.hse.client.ApiClient.shutil'; 'ru.hse.client.ApiClient' is not a package
+
+../task6_project/.venv/lib/python3.12/site-packages/_pytest/monkeypatch.py:84: ImportError
+_________________________ test_ping_missing_executable _________________________
+
+name = 'ru.hse.client.ApiClient.shutil'
+
+    def resolve(name: str) -> object:
+        # Simplified from zope.dottedname.
+        parts = name.split(".")
+    
+        used = parts.pop(0)
+        found: object = __import__(used)
+        for part in parts:
+            used += "." + part
+            try:
+                found = getattr(found, part)
+            except AttributeError:
+                pass
+            else:
+                continue
+            # We use explicit un-nesting of the handling block in order
+            # to avoid nested exceptions.
+            try:
+>               __import__(used)
+E               ModuleNotFoundError: No module named 'ru.hse.client.ApiClient.shutil'; 'ru.hse.client.ApiClient' is not a package
+
+../task6_project/.venv/lib/python3.12/site-packages/_pytest/monkeypatch.py:78: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a707740>
+
+    def test_ping_missing_executable(monkeypatch):
+>       monkeypatch.setattr("ru.hse.client.ApiClient.shutil.which", lambda name: None)
+
+tests/test_regressions.py:154: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../task6_project/.venv/lib/python3.12/site-packages/_pytest/monkeypatch.py:103: in derive_importpath
+    target = resolve(module)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+name = 'ru.hse.client.ApiClient.shutil'
+
+    def resolve(name: str) -> object:
+        # Simplified from zope.dottedname.
+        parts = name.split(".")
+    
+        used = parts.pop(0)
+        found: object = __import__(used)
+        for part in parts:
+            used += "." + part
+            try:
+                found = getattr(found, part)
+            except AttributeError:
+                pass
+            else:
+                continue
+            # We use explicit un-nesting of the handling block in order
+            # to avoid nested exceptions.
+            try:
+                __import__(used)
+            except ImportError as ex:
+                expected = str(ex).split()[-1]
+                if expected == used:
+                    raise
+                else:
+>                   raise ImportError(f"import error in {used}: {ex}") from ex
+E                   ImportError: import error in ru.hse.client.ApiClient.shutil: No module named 'ru.hse.client.ApiClient.shutil'; 'ru.hse.client.ApiClient' is not a package
+
+../task6_project/.venv/lib/python3.12/site-packages/_pytest/monkeypatch.py:84: ImportError
+___________________ test_ping_requires_positive_retry_count ____________________
+
+    def test_ping_requires_positive_retry_count():
+>       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests/test_regressions.py:160: Failed
+----------------------------- Captured stdout call -----------------------------
+PING localhost (127.0.0.1): 56 data bytes
+
+--- localhost ping statistics ---
+1 packets transmitted, 0 packets received, 100.0% packet loss
+----------------------------- Captured stderr call -----------------------------
+ping: sendto: Operation not permitted
+___________ test_unexpected_logout_response_is_wrapped_and_recorded ____________
+
+    def test_unexpected_logout_response_is_wrapped_and_recorded():
+        auth = create_autospec(IAuthorizationSource)
+        data = create_autospec(IAccountDataSource)
+        auth.login.return_value = R(R.SUCCEED, 7)
+        auth.logout.return_value = R(999)
+        manager = AccountManager(auth, data)
+>       account = manager.login("alice", "synthetic")
+
+tests/test_regressions.py:181: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <ru.hse.Account.Account object at 0x10a85b5f0>, login = 'alice'
+
+    def __init__(self, login):
+        self.storage: "Optional[IAccountDataSource]" = None
+        self.login = login
+        self._private_key = [None] * 256
+        self.active_session = None
+    
+>       r = random.Random(hash(login))
+E       NameError: name 'random' is not defined. Did you forget to import 'random'
+
+src/ru/hse/Account.py:15: NameError
+______ test_missing_storage_takes_priority_over_missing_session[deposit] _______
+
+operation = 'deposit'
+
+    @pytest.mark.parametrize("operation", ["deposit", "withdraw", "get_balance"])
+    def test_missing_storage_takes_priority_over_missing_session(operation):
+>       account = Account("alice")
+
+tests/test_regressions.py:200: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <ru.hse.Account.Account object at 0x10a82cd70>, login = 'alice'
+
+    def __init__(self, login):
+        self.storage: "Optional[IAccountDataSource]" = None
+        self.login = login
+        self._private_key = [None] * 256
+        self.active_session = None
+    
+>       r = random.Random(hash(login))
+E       NameError: name 'random' is not defined. Did you forget to import 'random'
+
+src/ru/hse/Account.py:15: NameError
+______ test_missing_storage_takes_priority_over_missing_session[withdraw] ______
+
+operation = 'withdraw'
+
+    @pytest.mark.parametrize("operation", ["deposit", "withdraw", "get_balance"])
+    def test_missing_storage_takes_priority_over_missing_session(operation):
+>       account = Account("alice")
+
+tests/test_regressions.py:200: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <ru.hse.Account.Account object at 0x10a81bb00>, login = 'alice'
+
+    def __init__(self, login):
+        self.storage: "Optional[IAccountDataSource]" = None
+        self.login = login
+        self._private_key = [None] * 256
+        self.active_session = None
+    
+>       r = random.Random(hash(login))
+E       NameError: name 'random' is not defined. Did you forget to import 'random'
+
+src/ru/hse/Account.py:15: NameError
+____ test_missing_storage_takes_priority_over_missing_session[get_balance] _____
+
+operation = 'get_balance'
+
+    @pytest.mark.parametrize("operation", ["deposit", "withdraw", "get_balance"])
+    def test_missing_storage_takes_priority_over_missing_session(operation):
+>       account = Account("alice")
+
+tests/test_regressions.py:200: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <ru.hse.Account.Account object at 0x10a818560>, login = 'alice'
+
+    def __init__(self, login):
+        self.storage: "Optional[IAccountDataSource]" = None
+        self.login = login
+        self._private_key = [None] * 256
+        self.active_session = None
+    
+>       r = random.Random(hash(login))
+E       NameError: name 'random' is not defined. Did you forget to import 'random'
+
+src/ru/hse/Account.py:15: NameError
+_______________ test_bad_numeric_body_is_not_a_success[deposit] ________________
+
+operation = 'deposit'
+
+    @pytest.mark.parametrize("operation", ["deposit", "withdraw", "get_balance"])
+    def test_bad_numeric_body_is_not_a_success(operation):
+>       account = Account("alice")
+
+tests/test_regressions.py:208: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <ru.hse.Account.Account object at 0x10a819d60>, login = 'alice'
+
+    def __init__(self, login):
+        self.storage: "Optional[IAccountDataSource]" = None
+        self.login = login
+        self._private_key = [None] * 256
+        self.active_session = None
+    
+>       r = random.Random(hash(login))
+E       NameError: name 'random' is not defined. Did you forget to import 'random'
+
+src/ru/hse/Account.py:15: NameError
+_______________ test_bad_numeric_body_is_not_a_success[withdraw] _______________
+
+operation = 'withdraw'
+
+    @pytest.mark.parametrize("operation", ["deposit", "withdraw", "get_balance"])
+    def test_bad_numeric_body_is_not_a_success(operation):
+>       account = Account("alice")
+
+tests/test_regressions.py:208: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <ru.hse.Account.Account object at 0x10a81aab0>, login = 'alice'
+
+    def __init__(self, login):
+        self.storage: "Optional[IAccountDataSource]" = None
+        self.login = login
+        self._private_key = [None] * 256
+        self.active_session = None
+    
+>       r = random.Random(hash(login))
+E       NameError: name 'random' is not defined. Did you forget to import 'random'
+
+src/ru/hse/Account.py:15: NameError
+_____________ test_bad_numeric_body_is_not_a_success[get_balance] ______________
+
+operation = 'get_balance'
+
+    @pytest.mark.parametrize("operation", ["deposit", "withdraw", "get_balance"])
+    def test_bad_numeric_body_is_not_a_success(operation):
+>       account = Account("alice")
+
+tests/test_regressions.py:208: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <ru.hse.Account.Account object at 0x10a8190d0>, login = 'alice'
+
+    def __init__(self, login):
+        self.storage: "Optional[IAccountDataSource]" = None
+        self.login = login
+        self._private_key = [None] * 256
+        self.active_session = None
+    
+>       r = random.Random(hash(login))
+E       NameError: name 'random' is not defined. Did you forget to import 'random'
+
+src/ru/hse/Account.py:15: NameError
+________________ test_zero_is_a_valid_server_session[register] _________________
+
+operation = 'register'
+
+    @pytest.mark.parametrize("operation", ["register", "login"])
+    def test_zero_is_a_valid_server_session(operation):
+        auth = create_autospec(IAuthorizationSource)
+        data = create_autospec(IAccountDataSource)
+        getattr(auth, operation).return_value = R(R.SUCCEED, 0)
+        auth.logout.return_value = R(R.SUCCEED)
+        manager = AccountManager(auth, data)
+        account = getattr(manager, operation)("alice", "synthetic")
+>       assert account is not None
+E       assert None is not None
+
+tests/test_regressions.py:225: AssertionError
+__________________ test_zero_is_a_valid_server_session[login] __________________
+
+operation = 'login'
+
+    @pytest.mark.parametrize("operation", ["register", "login"])
+    def test_zero_is_a_valid_server_session(operation):
+        auth = create_autospec(IAuthorizationSource)
+        data = create_autospec(IAccountDataSource)
+        getattr(auth, operation).return_value = R(R.SUCCEED, 0)
+        auth.logout.return_value = R(R.SUCCEED)
+        manager = AccountManager(auth, data)
+>       account = getattr(manager, operation)("alice", "synthetic")
+
+tests/test_regressions.py:224: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/ru/hse/client/AccountManager.py:80: in login
+    response = self.call_login(login, hashed)
+src/ru/hse/client/AccountManager.py:123: in call_login
+    account = Account(login)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <ru.hse.Account.Account object at 0x10a722ed0>, login = 'alice'
+
+    def __init__(self, login):
+        self.storage: "Optional[IAccountDataSource]" = None
+        self.login = login
+        self._private_key = [None] * 256
+        self.active_session = None
+    
+>       r = random.Random(hash(login))
+E       NameError: name 'random' is not defined. Did you forget to import 'random'
+
+src/ru/hse/Account.py:15: NameError
+=========================== short test summary info ============================
+FAILED tests/test_regressions.py::test_response_str_with_body[detail] - TypeE...
+FAILED tests/test_regressions.py::test_response_str_with_body[42] - TypeError...
+FAILED tests/test_regressions.py::test_response_str_with_body[body2] - TypeEr...
+FAILED tests/test_regressions.py::test_exception_keeps_response_and_formats_it
+FAILED tests/test_regressions.py::test_malformed_response_is_reported_with_original_input[0|9|body]
+FAILED tests/test_regressions.py::test_malformed_response_is_reported_with_original_input[0|2|bad]
+FAILED tests/test_regressions.py::test_malformed_response_is_reported_with_original_input[0|]
+FAILED tests/test_regressions.py::test_malformed_response_is_reported_with_original_input[0|1]
+FAILED tests/test_regressions.py::test_api_keeps_endpoint_payload_tls_and_timeout[withdraw-args0-/account/withdraw-payload0]
+FAILED tests/test_regressions.py::test_api_keeps_endpoint_payload_tls_and_timeout[deposit-args1-/account/deposit-payload1]
+FAILED tests/test_regressions.py::test_api_keeps_endpoint_payload_tls_and_timeout[get_balance-args2-/account/balance-payload2]
+FAILED tests/test_regressions.py::test_api_keeps_endpoint_payload_tls_and_timeout[register-args3-/register-payload3]
+FAILED tests/test_regressions.py::test_api_keeps_endpoint_payload_tls_and_timeout[login-args4-/login-payload4]
+FAILED tests/test_regressions.py::test_api_keeps_endpoint_payload_tls_and_timeout[logout-args5-/account/logout-payload5]
+FAILED tests/test_regressions.py::test_ping_rejects_untrusted_host_before_launch[-c]
+FAILED tests/test_regressions.py::test_ping_rejects_untrusted_host_before_launch[x;touch owned]
+FAILED tests/test_regressions.py::test_ping_rejects_untrusted_host_before_launch[$(id)]
+FAILED tests/test_regressions.py::test_ping_rejects_untrusted_host_before_launch[a b]
+FAILED tests/test_regressions.py::test_ping_rejects_untrusted_host_before_launch[]
+FAILED tests/test_regressions.py::test_ping_rejects_untrusted_host_before_launch[a..b]
+FAILED tests/test_regressions.py::test_ping_uses_absolute_executable_argv_and_retry_count
+FAILED tests/test_regressions.py::test_ping_missing_executable - ImportError:...
+FAILED tests/test_regressions.py::test_ping_requires_positive_retry_count - F...
+FAILED tests/test_regressions.py::test_unexpected_logout_response_is_wrapped_and_recorded
+FAILED tests/test_regressions.py::test_missing_storage_takes_priority_over_missing_session[deposit]
+FAILED tests/test_regressions.py::test_missing_storage_takes_priority_over_missing_session[withdraw]
+FAILED tests/test_regressions.py::test_missing_storage_takes_priority_over_missing_session[get_balance]
+FAILED tests/test_regressions.py::test_bad_numeric_body_is_not_a_success[deposit]
+FAILED tests/test_regressions.py::test_bad_numeric_body_is_not_a_success[withdraw]
+FAILED tests/test_regressions.py::test_bad_numeric_body_is_not_a_success[get_balance]
+FAILED tests/test_regressions.py::test_zero_is_a_valid_server_session[register]
+FAILED tests/test_regressions.py::test_zero_is_a_valid_server_session[login]
+32 failed, 12 passed in 12.05s

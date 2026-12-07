@@ -1,0 +1,7 @@
+{
+  "returncode": 1,
+  "changes": [
+    "call_register indentation",
+    "bad-param-name-override config spelling"
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "original_archive_sha256": "b713ecee5c29c467eb6ac853b8f957a8f788533f19b0b3d0901b4e5fa86c2a77",
+  "original_archive_bytes": 21540636,
+  "shared_jar_files_byte_identical": 36,
+  "restored_server_jar_files": 66,
+  "recovery_basis": "All complete Task 6 JARs, including HomeTask04Java.jar, are byte-identical to Task 3. Missing JARs restored by exact manifest filenames from the same complete distribution.",
+  "source_files": [
+    {
+      "file": "pytest.ini",
+      "sha256": "269b3ae438e51e00eeed61dece12c0c6ca22fb70faff89319d15db71eeef39de"
+    },
+    {
+      "file": "requirements.txt",
+      "sha256": "46cbd8a9a54820c8d87cac5950ef410e3c7178690cb4832aa87e88cc609e3e5a"
+    },
+    {
+      "file": "src/ru/hse/Account.py",
+      "sha256": "6e5dcbc979f72f52fcf1cde0eba48d7db00c4f63989a4ecbe5265a9aa587ccf6"
+    },
+    {
+      "file": "src/ru/hse/client/AccountManager.py",
+      "sha256": "11c82114884ff2c84401d3327ba6671b24830479f5f0caf97d10afc64969a059"
+    },
+    {
+      "file": "src/ru/hse/client/ApiClient.py",
+      "sha256": "24f41043d63a7b1ac55c1a64ebd7a455604b61c4812823610e71ec74aabea52a"
+    },
+    {
+      "file": "src/ru/hse/client/Client.py",
+      "sha256": "b60288499b3fc30076a02f5c63dedfc3ba1835e4a6fddf96d002d27c7aabac93"
+    },
+    {
+      "file": "src/ru/hse/client/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "src/ru/hse/IAccountDataSource.py",
+      "sha256": "c2d421e5cd9ca6a3828c3131fa5c33ae3090de4721006b93c218f0d06eaaf4bb"
+    },
+    {
+      "file": "src/ru/hse/IAuthorizationSource.py",
+      "sha256": "ff1ee52792d25143635653c27aee904f72c0b94e6e1bbf1307a554a5a19bdff3"
+    },
+    {
+      "file": "src/ru/hse/OperationException.py",
+      "sha256": "90bf2bdef8f0f0c002a6077732bba3955c267c0a147c326213560aa3b8ca84e8"
+    },
+    {
+      "file": "src/ru/hse/OperationResponse.py",
+      "sha256": "4586628b01f3cde13642df40b20d3840127ab79e9b240af89530c3b172dea609"
+    },
+    {
+      "file": "src/ru/hse/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "src/ru/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "sha256": "82e0292e1d0aa0d39587128da29c808af7c32de6476871ae3b1930019612b831"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "sha256": "d2ccd0087754e320ddeb1dec9c50e4724fa45e8788190b5647edbb1427ac41fe"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "sha256": "1b5b796fccb186b6d153211c52a8640caab9a98f4408fe2849b58ec9672b1e50"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "sha256": "1f5f9196bde588a73d9160c70d1b7ac823424a29c5e0aad5df92223821441f70"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "sha256": "04a9d2bb9e9c2cf9c6f422f59a72434b328c6129e2e593b0f4dbc32a5fa3d74b"
+    },
+    {
+      "file": "pyrefly.toml",
+      "sha256": "4d9d46fabf3a6cc70135a0309968f634c9b59cf898b178ad782430d4144cae56"
+    }
+  ],
+  "server_files": [
+    {
+      "file": "HdrHistogram-2.2.2.jar",
+      "sha256": "22d1d4316c4ec13a68b559e98c8256d69071593731da96136640f864fa14fad8",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "HikariCP-6.2.1.jar",
+      "sha256": "c659a083727ce9590277357b8c3f63fbae67207bb04beabc964c8f4f15307dbc",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "HomeTask04Java.jar",
+      "sha256": "9a57332b2062b4d1306dab198688a8124865c2135f41f342c2b21290b7c14a5d",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "LatencyUtils-2.0.3.jar",
+      "sha256": "a32a9ffa06b2f4e01c5360f8f9df7bc5d9454a5d373cd8f361347fa5a57165ec",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "annotations-13.0.jar",
+      "sha256": "ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "brotli4j-1.18.0.jar",
+      "sha256": "0cab5c97314362a1d0d59206eb79ace72363ceac029f5e932acec6ce6bb23db8",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "byte-buddy-1.17.7.jar",
+      "sha256": "3575dcb8a98faf943d3c1595c47a16047c4fce8a83ebbb26262f1a2f67546357",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "byte-buddy-agent-1.17.7.jar",
+      "sha256": "a9ba887dca252ad61b7d5153294f34e6f3bdf4b2736b04373d13615a695fc0ff",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "conscrypt-openjdk-uber-2.5.2.jar",
+      "sha256": "eaf537d98e033d0f0451cd1b8cc74e02d7b55ec882da63c88060d806ba89c348",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "hsqldb-2.7.4.jar",
+      "sha256": "5fab2bb4384ac06b762638c8fa2740c944b8d080e4796c0c6c2af8b90dd4e5ad",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "http2-common-11.0.25.jar",
+      "sha256": "a93800ff9f32ae97744cdb8b6a6536dfa51bd28c81b08b5285f7db7683d237f0",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "http2-hpack-11.0.25.jar",
+      "sha256": "8d4a442ca90687e8907ddd917a624ec7c979d171e7a50d5f3cda0a22676d6d91",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "http2-server-11.0.25.jar",
+      "sha256": "fdeaf02b38d3a7f14575c1c47a21b06f3786a5c64e4d3d87c215cbc587885402",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "jackson-annotations-2.18.3.jar",
+      "sha256": "8aa5740d80b5a5025508b41bbadbaa1fb3772267c628b2e30681a4f45f8b8931",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "jackson-core-2.18.3.jar",
+      "sha256": "056bc4d3e5e53ce821450fa97b3f9e0f8dde125cf6da6884353bb1f09582e1d9",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "jackson-databind-2.18.3.jar",
+      "sha256": "510bdda75a7a6186c5bf33b851239488a1450906ae5757121f2e1cc48a7e108f",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "jackson-datatype-jsr310-2.18.3.jar",
+      "sha256": "2e1df2feb93683d379969ceaf78b76a0ac115c67d04671958fddf4eed6e6401d",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "jackson-module-kotlin-2.18.3.jar",
+      "sha256": "93ba1638bbab8f8ebc750382477fe05754e78d00bff1473611ec33c305e2a197",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "javalin-6.7.0.jar",
+      "sha256": "fffe9231d909eed9fbd7cb9a68f0eb5744b482b3ec60e7acf982c465852f6dd6",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "javalin-bundle-6.7.0.jar",
+      "sha256": "bc7ef7be90a300068038a5c970667fb364b78227585703e3d5b8de4c15f89c02",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "javalin-context-mock-6.7.0.jar",
+      "sha256": "f30291cedca44538f3afd85dc72e0aa4d877ff9606634fe3b5fcfd82d54750ab",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "javalin-micrometer-6.7.0.jar",
+      "sha256": "e82accc5f44f9557ff61e8b04ba264fabf071ed84b69f83e3afd36851be4ce92",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "javalin-testtools-6.7.0.jar",
+      "sha256": "f55e915a8b893f6c326ea0ac2a01ef2a1710f80ec0866eeab9f97072aa8b448e",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "jbcrypt-0.4.jar",
+      "sha256": "e183f6f59404fc1e12073cfea4ace7ea103c900463cd21fb609a7c617ecdf624",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "jetty-alpn-conscrypt-server-11.0.25.jar",
+      "sha256": "071014d42a27343d755148f6a585eaf7c345e392a44f32bf4b5b284ae4b4f71f",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "jetty-alpn-server-11.0.25.jar",
+      "sha256": "de00f8244f6850ad302e8dc445b261e99b41832925e3b3a9b64ccdeb180e4e0b",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "jetty-http-11.0.25.jar",
+      "sha256": "7ae3f8055557e6cea13980eaa37eaf9d546cd57a2d358aa7cb2e5de7c4946169",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "jetty-io-11.0.25.jar",
+      "sha256": "6d5859f4ce88156c86aac0fa62d27a768d8f100aa6da5c13a82ec3c9ea16a349",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "jetty-jakarta-servlet-api-5.0.2.jar",
+      "sha256": "efb20997729f32bfa6c8a8319037c353f7ad460d5d49f336bf232998ea2358db",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "jetty-security-11.0.25.jar",
+      "sha256": "861a0be80a4dfa7935a89113d4ac4ed76505f079b22c9e2f1a84017908bbcd57",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "jetty-server-11.0.25.jar",
+      "sha256": "710652a7dccc0590cd0af2798dd3c4c93a777e7fb591d89d7cf02a4839bf0dd8",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "jetty-servlet-11.0.25.jar",
+      "sha256": "641eb7725c8aa27ff4f35e71b826f6c3fff5ce745d6997e520eafb887e3623ec",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "jetty-util-11.0.25.jar",
+      "sha256": "801ce0baaaf9a269fade7172dadd290c707f3bcdaf22b4292c323f6548b05959",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "jetty-webapp-11.0.25.jar",
+      "sha256": "1982c6fb76403fc2a808a6ae14a56b9e1c59ffcf5333f46b8cb7b0c664eb35b3",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "jetty-xml-11.0.25.jar",
+      "sha256": "5d57ca091a0c58fc6b1fbe10f86e76bd14f854e1ac666f67422b30ae291f9fed",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "junit-jupiter-api-6.0.2.jar",
+      "sha256": "407b20aded40781ad5440309639ef0c428e735b2b6f8831c5d2ff9041613195d",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "junit-jupiter-engine-6.0.2.jar",
+      "sha256": "2a7201cf4890483c1bb5045e91a59b7052a8189b2930a9be9514c63e1e58b3b6",
+      "origin": "Task 6.zip (complete CRC-verified entry)"
+    },
+    {
+      "file": "junit-jupiter-params-6.0.2.jar",
+      "sha256": "4c6f5877e852a7b891207c6e8d6a5eb19680d25b0c401d09a649d1ea17117b59",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "junit-platform-commons-6.0.2.jar",
+      "sha256": "1c49eab8ed3d81280459e3f3e1f119b928f9cfc530c7500c2a15a9ae8e7ad30d",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "junit-platform-engine-6.0.2.jar",
+      "sha256": "31495b754ba882ba693c19fa9d887e61af6f3850f58741bd58c3f129deca5517",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "junit-platform-launcher-6.0.2.jar",
+      "sha256": "bd9910f7bca4a9d4050ba85e1f076e3b8573239d45df79673862aab298595792",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "kotlin-reflect-1.8.10.jar",
+      "sha256": "99672410459045090d062a0194ed87008e2371f06946b6bfa7287c697f924bea",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "kotlin-stdlib-2.2.21.jar",
+      "sha256": "6558a3d233da56a20934b32159f9db5f86ed5816ef098f78a2c223dc6abb79dd",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "kotlin-stdlib-jdk7-1.9.25.jar",
+      "sha256": "fb5373dd761b4e93e3f538c5e853bba38a71143a181536e8f193ed6e4eddb3b8",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "kotlin-stdlib-jdk8-1.9.25.jar",
+      "sha256": "f94fdf78390ce9be30383bf039c5a935caea33b11f037fc7f86bbcee19287e5a",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "logback-classic-1.5.18.jar",
+      "sha256": "3e1533d0321f8815eef46750aee0111b41554f9a4644c3c4d2d404744b09f60f",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "logback-core-1.5.18.jar",
+      "sha256": "85139e7b57b464f8e5e36326dd81317648bed199ccc4f98cd42585f8d7571027",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "micrometer-commons-1.14.5.jar",
+      "sha256": "e98485ffecb7d8cc9af47cfe627ea8bf3897915dd0f34b3e3a190d6896875b4b",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "micrometer-core-1.14.5.jar",
+      "sha256": "7c0c55ef7fe1bef5b89453655e768ee05fd35b381bd67f9d42cfe48362174ca5",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "micrometer-jetty11-1.14.5.jar",
+      "sha256": "81763a3000c39c7a9b8babbf7935169f8ff832528434e6df22f64eea3a069e09",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "micrometer-observation-1.14.5.jar",
+      "sha256": "7cfbf714abdf3779c820ff19712199ac9bae03d2f0e809ba8e74c3663c12128a",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "mockito-core-5.21.0.jar",
+      "sha256": "03db23de742cbca42aa3d6127fdace560fac37b036d931870801f84c288bd286",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "mockito-junit-jupiter-5.21.0.jar",
+      "sha256": "107148b99e8cd0170302babc1f260123c405190ce83a0d2666b618be488c9b17",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "objenesis-3.3.jar",
+      "sha256": "02dfd0b0439a5591e35b708ed2f5474eb0948f53abf74637e959b8e4ef69bfeb",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "okhttp-jvm-5.3.0.jar",
+      "sha256": "7d6033eea0eb0045615e36bd5a250f2e0320885ffedb99d5c27a85e6f5f2f8ec",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "okio-jvm-3.16.2.jar",
+      "sha256": "a0a9f1abfb90c0a37b9c847cea39fff26d15f39253f5175632cdb948c96318d0",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "opentest4j-1.3.0.jar",
+      "sha256": "48e2df636cab6563ced64dcdff8abb2355627cb236ef0bf37598682ddf742f1b",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "service-1.18.0.jar",
+      "sha256": "6b27c85555992438530a88ae8192b15589fdc21ea22dc3c597393bf8f2dd8805",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "slf4j-api-2.0.17.jar",
+      "sha256": "7b751d952061954d5abfed7181c1f645d336091b679891591d63329c622eb832",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "slf4j-simple-2.0.16.jar",
+      "sha256": "effc32018658bea09d1e08c7d1060ccad46c086960f583d07dd7ffe9c1172a47",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "websocket-core-common-11.0.25.jar",
+      "sha256": "7c2ae37b08bf9b734c0805aaa135897cfacbb4930755b094247d03620d3b9010",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "websocket-core-server-11.0.25.jar",
+      "sha256": "411dfe5f345301ba3597a6dfc5c5c2fb1b0f4d37f347c915e77323ff1625039b",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "websocket-jetty-api-11.0.25.jar",
+      "sha256": "11524d9fa9012e4e8499bd65944fe05fb44e366a9fca7643b63efa75550b8796",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "websocket-jetty-common-11.0.25.jar",
+      "sha256": "960d446bbbf71c7b56c6ca69e85cbff834ae11a3d7158b8594ed8e7efc936fe6",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "websocket-jetty-server-11.0.25.jar",
+      "sha256": "4ac5eae9f626541d5fb0732173f7628dda9202081222f7ad2094cb7d4bddf620",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    },
+    {
+      "file": "websocket-servlet-11.0.25.jar",
+      "sha256": "932fa73a4e4de8dbfcf81357ebdd4c665d3c649cc9769125c1f1589d3c8d72cc",
+      "origin": "Task 3 complete server, same distribution verified by all shared JARs"
+    }
+  ]
+}

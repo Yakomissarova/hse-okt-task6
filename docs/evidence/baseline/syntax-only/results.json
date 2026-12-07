@@ -1,0 +1,84 @@
+[
+  {
+    "name": "01-black",
+    "command": [
+      "black",
+      "--check",
+      "--diff",
+      "src",
+      "tests"
+    ],
+    "returncode": 1
+  },
+  {
+    "name": "02-flake8",
+    "command": [
+      "flake8",
+      "src",
+      "--extend-ignore=CCR001"
+    ],
+    "returncode": 1
+  },
+  {
+    "name": "03-complexity",
+    "command": [
+      "flake8",
+      "src",
+      "--select=CCR001",
+      "--max-cognitive-complexity=7"
+    ],
+    "returncode": 1
+  },
+  {
+    "name": "04-pyrefly",
+    "command": [
+      "pyrefly",
+      "check",
+      "--config",
+      "pyrefly.toml"
+    ],
+    "returncode": 1
+  },
+  {
+    "name": "05-vulture",
+    "command": [
+      "vulture",
+      "src"
+    ],
+    "returncode": 3
+  },
+  {
+    "name": "06-bandit",
+    "command": [
+      "bandit",
+      "-r",
+      "src"
+    ],
+    "returncode": 1
+  },
+  {
+    "name": "07-pytest",
+    "command": [
+      "pytest",
+      "-q"
+    ],
+    "returncode": 1
+  },
+  {
+    "name": "08-vulture-tests",
+    "command": [
+      "vulture",
+      "tests"
+    ],
+    "returncode": 3
+  },
+  {
+    "name": "09-bandit-tests",
+    "command": [
+      "bandit",
+      "-r",
+      "tests"
+    ],
+    "returncode": 1
+  }
+]

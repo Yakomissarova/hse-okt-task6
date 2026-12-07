@@ -1,0 +1,262 @@
+[
+  {
+    "file": "tests/ru/hse/client/TestServerClientSystem.py",
+    "method": "test_client_register_success",
+    "assertions_unchanged": false
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerClientSystem.py",
+    "method": "test_client_login_success",
+    "assertions_unchanged": false
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "method": "test_login_success",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "method": "test_call_login_invalid_credentials",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "method": "test_call_login_already_logged_remote",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "method": "test_call_login_already_logged_local",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "method": "test_logout_success",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "method": "test_logout_not_logged_remote",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "method": "test_logout_not_logged_local",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "method": "test_account_manager_init_null_argument_first",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "method": "test_account_manager_init_null_argument_second",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "method": "test_account_manager_init_null_argument_both",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "method": "test_login_null_argument_first",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "method": "test_login_null_argument_second",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "method": "test_logout_null_account",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "method": "test_logout_incorrect_session",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "method": "test_deposit_no_source",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "method": "test_deposit_success",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "method": "test_deposit_exceptions",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "method": "test_withdraw_no_source",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "method": "test_withdraw_no_money",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "method": "test_withdraw_success",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "method": "test_withdraw_exceptions",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "method": "test_get_balance_no_source",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "method": "test_get_balance_success",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "method": "test_get_balance_exceptions",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "method": "test_account_get_login",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "method": "test_client_login_correct_success",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "method": "test_client_login_exceptions",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "method": "test_client_logout_login_correct_success",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "method": "test_client_login_login_already_logged",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "method": "test_client_logout_not_logged_remote",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "method": "test_client_logout_not_logged_local",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "method": "test_client_logout_logged_success",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "method": "test_client_logout_exceptions",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "method": "test_client_double_logout_logged_success",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "method": "test_client_get_balance_correct_success",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "method": "test_client_get_balance_local_not_logged_exceptions",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "method": "test_client_get_balance_exceptions",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "method": "test_client_deposit_correct_success",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "method": "test_client_deposit_correct_get_balance_test_success",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "method": "test_client_deposit_local_not_logged_exception",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "method": "test_client_deposit_not_logged_exception_get_balance",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "method": "test_client_deposit_exceptions",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "method": "test_client_deposit_exceptions_get_balance",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "method": "test_withdraw_no_money",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "method": "test_withdraw_successful",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "method": "test_withdraw_correct_balance_success",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "method": "test_withdraw_not_logged_exception",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "method": "test_withdraw_not_logged_get_balance",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "method": "test_client_withdraw_exceptions",
+    "assertions_unchanged": true
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "method": "test_client_withdraw_exceptions_get_balance",
+    "assertions_unchanged": true
+  }
+]
