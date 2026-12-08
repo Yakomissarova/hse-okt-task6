@@ -1,0 +1,98 @@
+...FF                                                                    [100%]
+=================================== FAILURES ===================================
+____________________ test_api_maps_network_errors[error3-5] ____________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x110e0eed0>
+error = TypeError('unsupported JSON value'), expected = 5
+
+    @pytest.mark.parametrize(
+        "error,expected",
+        [
+            (requests.ConnectionError("offline"), R.CONNECTION_ERROR),
+            (requests.Timeout("slow"), R.UNDEFINED_ERROR),
+            (requests.HTTPError("status"), R.UNDEFINED_ERROR),
+            (TypeError("unsupported JSON value"), R.UNDEFINED_ERROR),
+            (ValueError("invalid request data"), R.UNDEFINED_ERROR),
+        ],
+    )
+    def test_api_maps_network_errors(monkeypatch, error, expected):
+        monkeypatch.setattr(requests, "post", Mock(side_effect=error))
+>       response = ApiClient("https://bank.example").get_balance("alice", 7)
+
+tests/test_regressions.py:127: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/ru/hse/client/ApiClient.py:47: in get_balance
+    return self._post("/account/balance", {"login": login, "session": session})
+src/ru/hse/client/ApiClient.py:22: in _post
+    response = requests.post(
+/Users/julia/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py:1139: in __call__
+    return self._mock_call(*args, **kwargs)
+/Users/julia/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py:1143: in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Mock id='4578143040'>, args = ('https://bank.example/account/balance',)
+kwargs = {'headers': {'Content-Type': 'application/json'}, 'json': {'login': 'alice', 'session': 7}, 'timeout': (3.05, 10.0), 'verify': True}
+effect = TypeError('unsupported JSON value')
+
+    def _execute_mock_call(self, /, *args, **kwargs):
+        # separate from _increment_mock_call so that awaited functions are
+        # executed separately from their call, also AsyncMock overrides this method
+    
+        effect = self.side_effect
+        if effect is not None:
+            if _is_exception(effect):
+>               raise effect
+E               TypeError: unsupported JSON value
+
+/Users/julia/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py:1198: TypeError
+____________________ test_api_maps_network_errors[error4-5] ____________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x110e25940>
+error = ValueError('invalid request data'), expected = 5
+
+    @pytest.mark.parametrize(
+        "error,expected",
+        [
+            (requests.ConnectionError("offline"), R.CONNECTION_ERROR),
+            (requests.Timeout("slow"), R.UNDEFINED_ERROR),
+            (requests.HTTPError("status"), R.UNDEFINED_ERROR),
+            (TypeError("unsupported JSON value"), R.UNDEFINED_ERROR),
+            (ValueError("invalid request data"), R.UNDEFINED_ERROR),
+        ],
+    )
+    def test_api_maps_network_errors(monkeypatch, error, expected):
+        monkeypatch.setattr(requests, "post", Mock(side_effect=error))
+>       response = ApiClient("https://bank.example").get_balance("alice", 7)
+
+tests/test_regressions.py:127: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/ru/hse/client/ApiClient.py:47: in get_balance
+    return self._post("/account/balance", {"login": login, "session": session})
+src/ru/hse/client/ApiClient.py:22: in _post
+    response = requests.post(
+/Users/julia/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py:1139: in __call__
+    return self._mock_call(*args, **kwargs)
+/Users/julia/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py:1143: in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Mock id='4578236064'>, args = ('https://bank.example/account/balance',)
+kwargs = {'headers': {'Content-Type': 'application/json'}, 'json': {'login': 'alice', 'session': 7}, 'timeout': (3.05, 10.0), 'verify': True}
+effect = ValueError('invalid request data')
+
+    def _execute_mock_call(self, /, *args, **kwargs):
+        # separate from _increment_mock_call so that awaited functions are
+        # executed separately from their call, also AsyncMock overrides this method
+    
+        effect = self.side_effect
+        if effect is not None:
+            if _is_exception(effect):
+>               raise effect
+E               ValueError: invalid request data
+
+/Users/julia/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py:1198: ValueError
+=========================== short test summary info ============================
+FAILED tests/test_regressions.py::test_api_maps_network_errors[error3-5] - Ty...
+FAILED tests/test_regressions.py::test_api_maps_network_errors[error4-5] - Va...
+2 failed, 3 passed, 42 deselected in 0.44s

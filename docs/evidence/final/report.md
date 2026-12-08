@@ -1,8 +1,8 @@
-# Фактический отчёт: статический анализ и тесты
+# Результаты проверок
 
-Источник запуска: local-final-committed
-Начало (UTC): 2026-12-07T22:55:51.345063+00:00
-Commit: `d1fede28806b1ef06ab0642d7bd5c42bb6adee1b`
+Запуск: review-december-9
+Дата (UTC): 2026-12-08T23:02:16.576664+00:00
+Коммит: `48cd6b4efcc2bc5e6e084dca7e172fb21d0c1e22`
 
 ## Результаты
 
@@ -17,13 +17,13 @@ Commit: `d1fede28806b1ef06ab0642d7bd5c42bb6adee1b`
 | 07-pytest | PASS | 0 |
 | 08-tests-analysis | PASS | 0 |
 
-## Окружение
+## Версии инструментов и проверенные файлы
 
 ````json
 {
-  "label": "local-final-committed",
-  "started_utc": "2026-12-07T22:55:51.345063+00:00",
-  "revision": "d1fede28806b1ef06ab0642d7bd5c42bb6adee1b",
+  "label": "review-december-9",
+  "started_utc": "2026-12-08T23:02:16.576664+00:00",
+  "revision": "48cd6b4efcc2bc5e6e084dca7e172fb21d0c1e22",
   "python": "3.12.14 (main, Aug 25 2026, 13:50:22) [Clang 22.1.3 ]",
   "versions": {
     "black": "25.1.0",
@@ -43,8 +43,8 @@ Commit: `d1fede28806b1ef06ab0642d7bd5c42bb6adee1b`
     "pyrefly.toml": "07cc8aa135762fd744a87df92a53473c4c9a3714b29e481a78ad5e77abca8e4e",
     "pytest.ini": "269b3ae438e51e00eeed61dece12c0c6ca22fb70faff89319d15db71eeef39de",
     "requirements-lock.txt": "87b4e61901989f5825be88b635a9fdc4378d34100316d2ff1e69bb283186df96",
-    "scripts/audit_tests.py": "19643154c6837a106e9cb09a506bc859040118674874e9e59ed4a77d56ca3349",
-    "scripts/ci.py": "488606ef1ecba6a5b283defa2c7470869c21b57c544f5a1aa777b6287b9f59b3",
+    "scripts/audit_tests.py": "32346a75bf45312407bc31a937748e8003bc361c29eceaf05c78c08532b0114f",
+    "scripts/ci.py": "6c2ec3a165f274ed68d77a88d3c8cf757d05015b31ad9be2e0ae68a5c0225e3d",
     "scripts/package.py": "be3779344f29c3857f61392bee89925bd966d8c1119cb7a7d1b5ff06de2e7eef",
     "scripts/publish_report.py": "c5e6e0f6fb2885b734cb8aac01eaf07eb17ee90141f41eb82ce2c652d5717798",
     "scripts/verify_integrity.py": "af544c4d7fd31e7b423c2d95d6c77b469d9ce4657047f5bb5dfe74b158bd9320",
@@ -56,7 +56,7 @@ Commit: `d1fede28806b1ef06ab0642d7bd5c42bb6adee1b`
     "src/ru/hse/OperationResponse.py": "3f731952cca19386907b706c5eb843a35d63a5e18e68a887d5d6eaba0cb3f9ac",
     "src/ru/hse/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "src/ru/hse/client/AccountManager.py": "e9ccdd4a7e424d77ce0778b8baaae1362880afa268a4869cb6e36e49c97e33bb",
-    "src/ru/hse/client/ApiClient.py": "2bfa5b761ccb5620e767c87c3d95670cf5b13697a874376a4df09f5c63121538",
+    "src/ru/hse/client/ApiClient.py": "375d0506843122196e33e33281c4aac587a057763ba124dc547fbb32eece509b",
     "src/ru/hse/client/Client.py": "628a5cabee99297025396e6958e7ebdefd803f993ff6c2772080c43fa421079d",
     "src/ru/hse/client/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -68,7 +68,7 @@ Commit: `d1fede28806b1ef06ab0642d7bd5c42bb6adee1b`
     "tests/support/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "tests/support/server.py": "b9d332ace6ca376de8039505c601c166624b32f5cd9989edb9103920f033b127",
     "tests/test_ci_runner.py": "da7d24544aaf0fb21da6d9dc041fccef2c2ae51426aa039d455b6106ddc92c20",
-    "tests/test_regressions.py": "6d0655fa205b7b8e00c7d162e8acae44803287b37950e399d4a5d2960a105b36",
+    "tests/test_regressions.py": "0fe4d62e5aa897d9f02ce238f6ce64c761fa396d342e7fc2993a4fa87bb8aa45",
     "tests/test_server_lifecycle.py": "5da1f5618d697869a0cc2a1beb45ab15ab30e73be7b4afbeb3b6b711ff7b487a",
     "vulture_tests_whitelist.py": "e3f168b14f0af91f33c32e2e8db338fea489b1340f5d600241b72a2522393746",
     "vulture_whitelist.py": "7991f2a0656a535c1eac3618f97d01d34108b7e228be04f3720dd387c753ef46"
@@ -146,7 +146,7 @@ All done! ✨ 🍰 ✨
 [main]	INFO	cli include tests: None
 [main]	INFO	cli exclude tests: None
 [main]	INFO	running on Python 3.12.14
-Run started:2026-12-07 22:55:55.256526
+Run started:2026-12-08 23:02:22.056470
 
 Test results:
 	No issues identified.
@@ -178,10 +178,10 @@ Files skipped (0):
 Статус: PASS; код: 0
 
 ````text
-........................................................................ [ 59%]
-..................................................                       [100%]
+........................................................................ [ 57%]
+.....................................................                    [100%]
 - generated xml file: /Users/julia/HSE/ОКТ/дз 6/task6_project/output/ci/pytest.xml -
-122 passed in 7.82s
+125 passed in 8.04s
 
 ````
 
@@ -192,6 +192,6 @@ Files skipped (0):
 Статус: PASS; код: 0
 
 ````text
-Vulture: raw=3, reviewed=0; Bandit: raw=1, reviewed=231, unexpected=0
+Vulture: raw=3, reviewed=0; Bandit: raw=1, reviewed=234, unexpected=0
 
 ````

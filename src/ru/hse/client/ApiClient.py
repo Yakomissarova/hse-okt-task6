@@ -30,7 +30,7 @@ class ApiClient(IAccountDataSource, IAuthorizationSource):
             return R.from_string(response.text)
         except requests.ConnectionError as error:
             return R(R.CONNECTION_ERROR, str(error))
-        except requests.RequestException as error:
+        except Exception as error:
             return R(R.UNDEFINED_ERROR, str(error))
 
     def withdraw(self, login: str, session: int, balance: float) -> R:

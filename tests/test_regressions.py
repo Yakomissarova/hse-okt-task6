@@ -118,6 +118,8 @@ def test_api_keeps_endpoint_payload_tls_and_timeout(
         (requests.ConnectionError("offline"), R.CONNECTION_ERROR),
         (requests.Timeout("slow"), R.UNDEFINED_ERROR),
         (requests.HTTPError("status"), R.UNDEFINED_ERROR),
+        (TypeError("unsupported JSON value"), R.UNDEFINED_ERROR),
+        (ValueError("invalid request data"), R.UNDEFINED_ERROR),
     ],
 )
 def test_api_maps_network_errors(monkeypatch, error, expected):
@@ -226,3 +228,15 @@ def test_zero_is_a_valid_server_session(operation):
     assert account.active_session == 0
     assert manager.logout(account) is True
     auth.logout.assert_called_once_with("alice", 0)
+
+
+def test_register_wraps_unexpected_server_code_without_type_error():
+    auth = create_autospec(IAuthorizationSource)
+    data = create_autospec(IAccountDataSource)
+    server_response = R(R.ALREADY_INITIATED)
+    auth.register.return_value = server_response
+    manager = AccountManager(auth, data)
+    assert manager.register("alice", "synthetic") is None
+    response = manager.get_exceptions()[-1].response
+    assert response.code == R.INCORRECT_RESPONSE
+    assert response.body is server_response

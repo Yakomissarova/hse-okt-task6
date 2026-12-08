@@ -1,17 +1,17 @@
 {
   "errors": [],
-  "generated_at": "2026-12-07T22:58:59Z",
+  "generated_at": "2026-12-08T23:06:32Z",
   "metrics": {
     "_totals": {
-      "CONFIDENCE.HIGH": 198,
+      "CONFIDENCE.HIGH": 201,
       "CONFIDENCE.LOW": 0,
       "CONFIDENCE.MEDIUM": 33,
       "CONFIDENCE.UNDEFINED": 0,
       "SEVERITY.HIGH": 0,
-      "SEVERITY.LOW": 231,
+      "SEVERITY.LOW": 234,
       "SEVERITY.MEDIUM": 0,
       "SEVERITY.UNDEFINED": 0,
-      "loc": 1646,
+      "loc": 1658,
       "nosec": 0,
       "skipped_tests": 0
     },
@@ -133,15 +133,15 @@
       "skipped_tests": 0
     },
     "tests/test_regressions.py": {
-      "CONFIDENCE.HIGH": 32,
+      "CONFIDENCE.HIGH": 35,
       "CONFIDENCE.LOW": 0,
       "CONFIDENCE.MEDIUM": 0,
       "CONFIDENCE.UNDEFINED": 0,
       "SEVERITY.HIGH": 0,
-      "SEVERITY.LOW": 32,
+      "SEVERITY.LOW": 35,
       "SEVERITY.MEDIUM": 0,
       "SEVERITY.UNDEFINED": 0,
-      "loc": 189,
+      "loc": 201,
       "nosec": 0,
       "skipped_tests": 0
     },
@@ -4701,7 +4701,7 @@
       "test_name": "assert_used"
     },
     {
-      "code": "125     response = ApiClient(\"https://bank.example\").get_balance(\"alice\", 7)\n126     assert response.code == expected\n127     assert response.body == str(error)\n",
+      "code": "127     response = ApiClient(\"https://bank.example\").get_balance(\"alice\", 7)\n128     assert response.code == expected\n129     assert response.body == str(error)\n",
       "col_offset": 4,
       "end_col_offset": 36,
       "filename": "tests/test_regressions.py",
@@ -4712,16 +4712,16 @@
       },
       "issue_severity": "LOW",
       "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
-      "line_number": 126,
+      "line_number": 128,
       "line_range": [
-        126
+        128
       ],
       "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
       "test_id": "B101",
       "test_name": "assert_used"
     },
     {
-      "code": "126     assert response.code == expected\n127     assert response.body == str(error)\n128 \n",
+      "code": "128     assert response.code == expected\n129     assert response.body == str(error)\n130 \n",
       "col_offset": 4,
       "end_col_offset": 38,
       "filename": "tests/test_regressions.py",
@@ -4732,38 +4732,18 @@
       },
       "issue_severity": "LOW",
       "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
-      "line_number": 127,
+      "line_number": 129,
       "line_range": [
-        127
+        129
       ],
       "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
       "test_id": "B101",
       "test_name": "assert_used"
     },
     {
-      "code": "144     monkeypatch.setattr(\"ru.hse.client.ApiClient.subprocess.run\", launch)\n145     assert ApiClient(\"https://bank.example\").ping(\"127.0.0.1\", 2) is True\n146     args, kwargs = launch.call_args\n",
+      "code": "146     monkeypatch.setattr(\"ru.hse.client.ApiClient.subprocess.run\", launch)\n147     assert ApiClient(\"https://bank.example\").ping(\"127.0.0.1\", 2) is True\n148     args, kwargs = launch.call_args\n",
       "col_offset": 4,
       "end_col_offset": 73,
-      "filename": "tests/test_regressions.py",
-      "issue_confidence": "HIGH",
-      "issue_cwe": {
-        "id": 703,
-        "link": "https://cwe.mitre.org/data/definitions/703.html"
-      },
-      "issue_severity": "LOW",
-      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
-      "line_number": 145,
-      "line_range": [
-        145
-      ],
-      "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
-      "test_id": "B101",
-      "test_name": "assert_used"
-    },
-    {
-      "code": "146     args, kwargs = launch.call_args\n147     assert args[0][1:] == [\"-c\", \"2\", \"127.0.0.1\"]\n148     assert args[0][0].startswith(\"/\")\n",
-      "col_offset": 4,
-      "end_col_offset": 50,
       "filename": "tests/test_regressions.py",
       "issue_confidence": "HIGH",
       "issue_cwe": {
@@ -4781,29 +4761,9 @@
       "test_name": "assert_used"
     },
     {
-      "code": "147     assert args[0][1:] == [\"-c\", \"2\", \"127.0.0.1\"]\n148     assert args[0][0].startswith(\"/\")\n149     assert kwargs[\"timeout\"] == 15\n",
+      "code": "148     args, kwargs = launch.call_args\n149     assert args[0][1:] == [\"-c\", \"2\", \"127.0.0.1\"]\n150     assert args[0][0].startswith(\"/\")\n",
       "col_offset": 4,
-      "end_col_offset": 37,
-      "filename": "tests/test_regressions.py",
-      "issue_confidence": "HIGH",
-      "issue_cwe": {
-        "id": 703,
-        "link": "https://cwe.mitre.org/data/definitions/703.html"
-      },
-      "issue_severity": "LOW",
-      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
-      "line_number": 148,
-      "line_range": [
-        148
-      ],
-      "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
-      "test_id": "B101",
-      "test_name": "assert_used"
-    },
-    {
-      "code": "148     assert args[0][0].startswith(\"/\")\n149     assert kwargs[\"timeout\"] == 15\n150     assert \"shell\" not in kwargs\n",
-      "col_offset": 4,
-      "end_col_offset": 34,
+      "end_col_offset": 50,
       "filename": "tests/test_regressions.py",
       "issue_confidence": "HIGH",
       "issue_cwe": {
@@ -4821,9 +4781,9 @@
       "test_name": "assert_used"
     },
     {
-      "code": "149     assert kwargs[\"timeout\"] == 15\n150     assert \"shell\" not in kwargs\n151 \n",
+      "code": "149     assert args[0][1:] == [\"-c\", \"2\", \"127.0.0.1\"]\n150     assert args[0][0].startswith(\"/\")\n151     assert kwargs[\"timeout\"] == 15\n",
       "col_offset": 4,
-      "end_col_offset": 32,
+      "end_col_offset": 37,
       "filename": "tests/test_regressions.py",
       "issue_confidence": "HIGH",
       "issue_cwe": {
@@ -4841,7 +4801,47 @@
       "test_name": "assert_used"
     },
     {
-      "code": "171     response = getattr(AccountManager(auth, data), operation)(\"alice\", \"synthetic\")\n172     assert response.code == R.INCORRECT_RESPONSE\n173 \n",
+      "code": "150     assert args[0][0].startswith(\"/\")\n151     assert kwargs[\"timeout\"] == 15\n152     assert \"shell\" not in kwargs\n",
+      "col_offset": 4,
+      "end_col_offset": 34,
+      "filename": "tests/test_regressions.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 151,
+      "line_range": [
+        151
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "151     assert kwargs[\"timeout\"] == 15\n152     assert \"shell\" not in kwargs\n153 \n",
+      "col_offset": 4,
+      "end_col_offset": 32,
+      "filename": "tests/test_regressions.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 152,
+      "line_range": [
+        152
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "173     response = getattr(AccountManager(auth, data), operation)(\"alice\", \"synthetic\")\n174     assert response.code == R.INCORRECT_RESPONSE\n175 \n",
       "col_offset": 4,
       "end_col_offset": 48,
       "filename": "tests/test_regressions.py",
@@ -4852,38 +4852,18 @@
       },
       "issue_severity": "LOW",
       "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
-      "line_number": 172,
+      "line_number": 174,
       "line_range": [
-        172
+        174
       ],
       "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
       "test_id": "B101",
       "test_name": "assert_used"
     },
     {
-      "code": "181     account = manager.login(\"alice\", \"synthetic\")\n182     assert manager.logout(account) is False\n183     response = manager.get_exceptions()[-1].response\n",
+      "code": "183     account = manager.login(\"alice\", \"synthetic\")\n184     assert manager.logout(account) is False\n185     response = manager.get_exceptions()[-1].response\n",
       "col_offset": 4,
       "end_col_offset": 43,
-      "filename": "tests/test_regressions.py",
-      "issue_confidence": "HIGH",
-      "issue_cwe": {
-        "id": 703,
-        "link": "https://cwe.mitre.org/data/definitions/703.html"
-      },
-      "issue_severity": "LOW",
-      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
-      "line_number": 182,
-      "line_range": [
-        182
-      ],
-      "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
-      "test_id": "B101",
-      "test_name": "assert_used"
-    },
-    {
-      "code": "183     response = manager.get_exceptions()[-1].response\n184     assert response.code == R.INCORRECT_RESPONSE\n185     assert response.body.code == 999\n",
-      "col_offset": 4,
-      "end_col_offset": 48,
       "filename": "tests/test_regressions.py",
       "issue_confidence": "HIGH",
       "issue_cwe": {
@@ -4901,7 +4881,27 @@
       "test_name": "assert_used"
     },
     {
-      "code": "184     assert response.code == R.INCORRECT_RESPONSE\n185     assert response.body.code == 999\n186 \n",
+      "code": "185     response = manager.get_exceptions()[-1].response\n186     assert response.code == R.INCORRECT_RESPONSE\n187     assert response.body.code == 999\n",
+      "col_offset": 4,
+      "end_col_offset": 48,
+      "filename": "tests/test_regressions.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 186,
+      "line_range": [
+        186
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "186     assert response.code == R.INCORRECT_RESPONSE\n187     assert response.body.code == 999\n188 \n",
       "col_offset": 4,
       "end_col_offset": 36,
       "filename": "tests/test_regressions.py",
@@ -4912,16 +4912,16 @@
       },
       "issue_severity": "LOW",
       "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
-      "line_number": 185,
+      "line_number": 187,
       "line_range": [
-        185
+        187
       ],
       "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
       "test_id": "B101",
       "test_name": "assert_used"
     },
     {
-      "code": "194     snapshot.clear()\n195     assert len(manager.get_exceptions()) == 1\n196 \n",
+      "code": "196     snapshot.clear()\n197     assert len(manager.get_exceptions()) == 1\n198 \n",
       "col_offset": 4,
       "end_col_offset": 45,
       "filename": "tests/test_regressions.py",
@@ -4932,16 +4932,16 @@
       },
       "issue_severity": "LOW",
       "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
-      "line_number": 195,
+      "line_number": 197,
       "line_range": [
-        195
+        197
       ],
       "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
       "test_id": "B101",
       "test_name": "assert_used"
     },
     {
-      "code": "202     response = getattr(account, operation)(*args)\n203     assert response is R.CONNECTION_ERROR_RESPONSE\n204 \n",
+      "code": "204     response = getattr(account, operation)(*args)\n205     assert response is R.CONNECTION_ERROR_RESPONSE\n206 \n",
       "col_offset": 4,
       "end_col_offset": 50,
       "filename": "tests/test_regressions.py",
@@ -4952,16 +4952,16 @@
       },
       "issue_severity": "LOW",
       "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
-      "line_number": 203,
+      "line_number": 205,
       "line_range": [
-        203
+        205
       ],
       "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
       "test_id": "B101",
       "test_name": "assert_used"
     },
     {
-      "code": "213     args = () if operation == \"get_balance\" else (1.0,)\n214     assert getattr(account, operation)(*args).code == R.INCORRECT_RESPONSE\n215 \n",
+      "code": "215     args = () if operation == \"get_balance\" else (1.0,)\n216     assert getattr(account, operation)(*args).code == R.INCORRECT_RESPONSE\n217 \n",
       "col_offset": 4,
       "end_col_offset": 74,
       "filename": "tests/test_regressions.py",
@@ -4972,58 +4972,18 @@
       },
       "issue_severity": "LOW",
       "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
-      "line_number": 214,
+      "line_number": 216,
       "line_range": [
-        214
+        216
       ],
       "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
       "test_id": "B101",
       "test_name": "assert_used"
     },
     {
-      "code": "224     account = getattr(manager, operation)(\"alice\", \"synthetic\")\n225     assert account is not None\n226     assert account.active_session == 0\n",
+      "code": "226     account = getattr(manager, operation)(\"alice\", \"synthetic\")\n227     assert account is not None\n228     assert account.active_session == 0\n",
       "col_offset": 4,
       "end_col_offset": 30,
-      "filename": "tests/test_regressions.py",
-      "issue_confidence": "HIGH",
-      "issue_cwe": {
-        "id": 703,
-        "link": "https://cwe.mitre.org/data/definitions/703.html"
-      },
-      "issue_severity": "LOW",
-      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
-      "line_number": 225,
-      "line_range": [
-        225
-      ],
-      "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
-      "test_id": "B101",
-      "test_name": "assert_used"
-    },
-    {
-      "code": "225     assert account is not None\n226     assert account.active_session == 0\n227     assert manager.logout(account) is True\n",
-      "col_offset": 4,
-      "end_col_offset": 38,
-      "filename": "tests/test_regressions.py",
-      "issue_confidence": "HIGH",
-      "issue_cwe": {
-        "id": 703,
-        "link": "https://cwe.mitre.org/data/definitions/703.html"
-      },
-      "issue_severity": "LOW",
-      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
-      "line_number": 226,
-      "line_range": [
-        226
-      ],
-      "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
-      "test_id": "B101",
-      "test_name": "assert_used"
-    },
-    {
-      "code": "226     assert account.active_session == 0\n227     assert manager.logout(account) is True\n228     auth.logout.assert_called_once_with(\"alice\", 0)\n",
-      "col_offset": 4,
-      "end_col_offset": 42,
       "filename": "tests/test_regressions.py",
       "issue_confidence": "HIGH",
       "issue_cwe": {
@@ -5035,6 +4995,106 @@
       "line_number": 227,
       "line_range": [
         227
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "227     assert account is not None\n228     assert account.active_session == 0\n229     assert manager.logout(account) is True\n",
+      "col_offset": 4,
+      "end_col_offset": 38,
+      "filename": "tests/test_regressions.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 228,
+      "line_range": [
+        228
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "228     assert account.active_session == 0\n229     assert manager.logout(account) is True\n230     auth.logout.assert_called_once_with(\"alice\", 0)\n",
+      "col_offset": 4,
+      "end_col_offset": 42,
+      "filename": "tests/test_regressions.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 229,
+      "line_range": [
+        229
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "238     manager = AccountManager(auth, data)\n239     assert manager.register(\"alice\", \"synthetic\") is None\n240     response = manager.get_exceptions()[-1].response\n",
+      "col_offset": 4,
+      "end_col_offset": 57,
+      "filename": "tests/test_regressions.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 239,
+      "line_range": [
+        239
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "240     response = manager.get_exceptions()[-1].response\n241     assert response.code == R.INCORRECT_RESPONSE\n242     assert response.body is server_response\n",
+      "col_offset": 4,
+      "end_col_offset": 48,
+      "filename": "tests/test_regressions.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 241,
+      "line_range": [
+        241
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "241     assert response.code == R.INCORRECT_RESPONSE\n242     assert response.body is server_response\n",
+      "col_offset": 4,
+      "end_col_offset": 43,
+      "filename": "tests/test_regressions.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 242,
+      "line_range": [
+        242
       ],
       "more_info": "https://bandit.readthedocs.io/en/1.8.6/plugins/b101_assert_used.html",
       "test_id": "B101",

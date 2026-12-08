@@ -24,13 +24,13 @@ def bandit_reason(issue: dict) -> str | None:
     if not filename.startswith("tests/"):
         return None
     if rule == "B101":
-        return "pytest assertions are the test oracle, not production access checks"
+        return "Проверка assert в тесте pytest."
     if rule == "B105" and any(
         value in issue["code"] for value in ('"somePassword"', '"wrongPassword"')
     ):
-        return "fixed synthetic credentials for local mocks, not a real account secret"
+        return "Тестовый пароль для мока."
     if filename == "tests/support/server.py" and rule in {"B404", "B603"}:
-        return "owned local Java fixture; resolved executable, fixed JAR and argv, no shell"
+        return "Фикстура запускает тестовый Java-сервер без shell."
     return None
 
 
@@ -76,14 +76,14 @@ def main() -> int:
     }
     (output / "review.json").write_text(json.dumps(summary, indent=2) + "\n")
     lines = [
-        "# Дополнительный анализ tests/",
+        "# Проверка файлов tests/",
         "",
-        f"Vulture raw exit: {raw_vulture.returncode}; with documented whitelist: {reviewed_vulture.returncode}",
-        f"Bandit raw exit: {raw_bandit.returncode}; findings: {len(decisions)}",
+        f"Vulture: код до списка исключений {raw_vulture.returncode}, после {reviewed_vulture.returncode}.",
+        f"Bandit: код {raw_bandit.returncode}, предупреждений {len(decisions)}.",
         "",
-        "Raw nonzero exit codes are preserved above. Only individually classified test findings are accepted.",
+        "Ниже указано, почему оставлены предупреждения. Полный вывод сохранён рядом с отчётом.",
         "",
-        "| File | Line | Rule | Decision |",
+        "| Файл | Строка | Правило | Объяснение |",
         "|---|---|---|---|",
     ]
     lines.extend(

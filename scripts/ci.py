@@ -108,11 +108,11 @@ def write_report(output: Path, results: list[dict], metadata: dict) -> None:
         json.dumps({"metadata": metadata, "checks": results}, indent=2) + "\n"
     )
     lines = [
-        "# Фактический отчёт: статический анализ и тесты",
+        "# Результаты проверок",
         "",
-        f"Источник запуска: {metadata['label']}",
-        f"Начало (UTC): {metadata['started_utc']}",
-        f"Commit: `{metadata['revision']}`",
+        f"Запуск: {metadata['label']}",
+        f"Дата (UTC): {metadata['started_utc']}",
+        f"Коммит: `{metadata['revision']}`",
         "",
         "## Результаты",
         "",
@@ -124,7 +124,7 @@ def write_report(output: Path, results: list[dict], metadata: dict) -> None:
     lines.extend(
         [
             "",
-            "## Окружение",
+            "## Версии инструментов и проверенные файлы",
             "",
             "````json",
             json.dumps(metadata, ensure_ascii=False, indent=2),

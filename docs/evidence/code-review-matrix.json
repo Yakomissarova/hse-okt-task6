@@ -1,0 +1,925 @@
+{
+  "cases": 2430,
+  "unchanged": 2406,
+  "differences": [
+    {
+      "case": "logout:-1:0:True",
+      "before": {
+        "active": [
+          "alice"
+        ],
+        "calls": [],
+        "recorded": [
+          {
+            "body": null,
+            "code": 2
+          }
+        ],
+        "return": false
+      },
+      "after": {
+        "active": [
+          "alice"
+        ],
+        "calls": [
+          [
+            "logout",
+            "alice",
+            0
+          ]
+        ],
+        "recorded": [
+          {
+            "body": {
+              "body": null,
+              "code": -1
+            },
+            "code": 4
+          }
+        ],
+        "return": false
+      },
+      "reason": "zero session on logout"
+    },
+    {
+      "case": "logout:0:0:True",
+      "before": {
+        "active": [
+          "alice"
+        ],
+        "calls": [],
+        "recorded": [
+          {
+            "body": null,
+            "code": 2
+          }
+        ],
+        "return": false
+      },
+      "after": {
+        "active": [],
+        "calls": [
+          [
+            "logout",
+            "alice",
+            0
+          ]
+        ],
+        "recorded": [],
+        "return": true
+      },
+      "reason": "zero session on logout"
+    },
+    {
+      "case": "logout:10:0:True",
+      "before": {
+        "active": [
+          "alice"
+        ],
+        "calls": [],
+        "recorded": [
+          {
+            "body": null,
+            "code": 2
+          }
+        ],
+        "return": false
+      },
+      "after": {
+        "active": [
+          "alice"
+        ],
+        "calls": [
+          [
+            "logout",
+            "alice",
+            0
+          ]
+        ],
+        "recorded": [
+          {
+            "body": {
+              "body": null,
+              "code": 10
+            },
+            "code": 4
+          }
+        ],
+        "return": false
+      },
+      "reason": "zero session on logout"
+    },
+    {
+      "case": "logout:11:0:True",
+      "before": {
+        "active": [
+          "alice"
+        ],
+        "calls": [],
+        "recorded": [
+          {
+            "body": null,
+            "code": 2
+          }
+        ],
+        "return": false
+      },
+      "after": {
+        "active": [
+          "alice"
+        ],
+        "calls": [
+          [
+            "logout",
+            "alice",
+            0
+          ]
+        ],
+        "recorded": [
+          {
+            "body": null,
+            "code": 11
+          }
+        ],
+        "return": false
+      },
+      "reason": "zero session on logout"
+    },
+    {
+      "case": "logout:12:0:True",
+      "before": {
+        "active": [
+          "alice"
+        ],
+        "calls": [],
+        "recorded": [
+          {
+            "body": null,
+            "code": 2
+          }
+        ],
+        "return": false
+      },
+      "after": {
+        "active": [
+          "alice"
+        ],
+        "calls": [
+          [
+            "logout",
+            "alice",
+            0
+          ]
+        ],
+        "recorded": [
+          {
+            "body": {
+              "body": null,
+              "code": 12
+            },
+            "code": 4
+          }
+        ],
+        "return": false
+      },
+      "reason": "zero session on logout"
+    },
+    {
+      "case": "logout:13:0:True",
+      "before": {
+        "active": [
+          "alice"
+        ],
+        "calls": [],
+        "recorded": [
+          {
+            "body": null,
+            "code": 2
+          }
+        ],
+        "return": false
+      },
+      "after": {
+        "active": [
+          "alice"
+        ],
+        "calls": [
+          [
+            "logout",
+            "alice",
+            0
+          ]
+        ],
+        "recorded": [
+          {
+            "body": {
+              "body": null,
+              "code": 13
+            },
+            "code": 4
+          }
+        ],
+        "return": false
+      },
+      "reason": "zero session on logout"
+    },
+    {
+      "case": "logout:1:0:True",
+      "before": {
+        "active": [
+          "alice"
+        ],
+        "calls": [],
+        "recorded": [
+          {
+            "body": null,
+            "code": 2
+          }
+        ],
+        "return": false
+      },
+      "after": {
+        "active": [
+          "alice"
+        ],
+        "calls": [
+          [
+            "logout",
+            "alice",
+            0
+          ]
+        ],
+        "recorded": [
+          {
+            "body": {
+              "body": null,
+              "code": 1
+            },
+            "code": 4
+          }
+        ],
+        "return": false
+      },
+      "reason": "zero session on logout"
+    },
+    {
+      "case": "logout:2:0:True",
+      "before": {
+        "active": [
+          "alice"
+        ],
+        "calls": [],
+        "recorded": [
+          {
+            "body": null,
+            "code": 2
+          }
+        ],
+        "return": false
+      },
+      "after": {
+        "active": [
+          "alice"
+        ],
+        "calls": [
+          [
+            "logout",
+            "alice",
+            0
+          ]
+        ],
+        "recorded": [
+          {
+            "body": null,
+            "code": 2
+          }
+        ],
+        "return": false
+      },
+      "reason": "zero session on logout"
+    },
+    {
+      "case": "logout:3:0:True",
+      "before": {
+        "active": [
+          "alice"
+        ],
+        "calls": [],
+        "recorded": [
+          {
+            "body": null,
+            "code": 2
+          }
+        ],
+        "return": false
+      },
+      "after": {
+        "active": [
+          "alice"
+        ],
+        "calls": [
+          [
+            "logout",
+            "alice",
+            0
+          ]
+        ],
+        "recorded": [
+          {
+            "body": {
+              "body": null,
+              "code": 3
+            },
+            "code": 4
+          }
+        ],
+        "return": false
+      },
+      "reason": "zero session on logout"
+    },
+    {
+      "case": "logout:4:0:True",
+      "before": {
+        "active": [
+          "alice"
+        ],
+        "calls": [],
+        "recorded": [
+          {
+            "body": null,
+            "code": 2
+          }
+        ],
+        "return": false
+      },
+      "after": {
+        "active": [
+          "alice"
+        ],
+        "calls": [
+          [
+            "logout",
+            "alice",
+            0
+          ]
+        ],
+        "recorded": [
+          {
+            "body": {
+              "body": null,
+              "code": 4
+            },
+            "code": 4
+          }
+        ],
+        "return": false
+      },
+      "reason": "zero session on logout"
+    },
+    {
+      "case": "logout:5:0:True",
+      "before": {
+        "active": [
+          "alice"
+        ],
+        "calls": [],
+        "recorded": [
+          {
+            "body": null,
+            "code": 2
+          }
+        ],
+        "return": false
+      },
+      "after": {
+        "active": [
+          "alice"
+        ],
+        "calls": [
+          [
+            "logout",
+            "alice",
+            0
+          ]
+        ],
+        "recorded": [
+          {
+            "body": null,
+            "code": 5
+          }
+        ],
+        "return": false
+      },
+      "reason": "zero session on logout"
+    },
+    {
+      "case": "logout:6:0:True",
+      "before": {
+        "active": [
+          "alice"
+        ],
+        "calls": [],
+        "recorded": [
+          {
+            "body": null,
+            "code": 2
+          }
+        ],
+        "return": false
+      },
+      "after": {
+        "active": [
+          "alice"
+        ],
+        "calls": [
+          [
+            "logout",
+            "alice",
+            0
+          ]
+        ],
+        "recorded": [
+          {
+            "body": null,
+            "code": 6
+          }
+        ],
+        "return": false
+      },
+      "reason": "zero session on logout"
+    },
+    {
+      "case": "logout:7:0:True",
+      "before": {
+        "active": [
+          "alice"
+        ],
+        "calls": [],
+        "recorded": [
+          {
+            "body": null,
+            "code": 2
+          }
+        ],
+        "return": false
+      },
+      "after": {
+        "active": [
+          "alice"
+        ],
+        "calls": [
+          [
+            "logout",
+            "alice",
+            0
+          ]
+        ],
+        "recorded": [
+          {
+            "body": {
+              "body": null,
+              "code": 7
+            },
+            "code": 4
+          }
+        ],
+        "return": false
+      },
+      "reason": "zero session on logout"
+    },
+    {
+      "case": "logout:8:0:True",
+      "before": {
+        "active": [
+          "alice"
+        ],
+        "calls": [],
+        "recorded": [
+          {
+            "body": null,
+            "code": 2
+          }
+        ],
+        "return": false
+      },
+      "after": {
+        "active": [
+          "alice"
+        ],
+        "calls": [
+          [
+            "logout",
+            "alice",
+            0
+          ]
+        ],
+        "recorded": [
+          {
+            "body": {
+              "body": null,
+              "code": 8
+            },
+            "code": 4
+          }
+        ],
+        "return": false
+      },
+      "reason": "zero session on logout"
+    },
+    {
+      "case": "logout:9:0:True",
+      "before": {
+        "active": [
+          "alice"
+        ],
+        "calls": [],
+        "recorded": [
+          {
+            "body": null,
+            "code": 2
+          }
+        ],
+        "return": false
+      },
+      "after": {
+        "active": [
+          "alice"
+        ],
+        "calls": [
+          [
+            "logout",
+            "alice",
+            0
+          ]
+        ],
+        "recorded": [
+          {
+            "body": {
+              "body": null,
+              "code": 9
+            },
+            "code": 4
+          }
+        ],
+        "return": false
+      },
+      "reason": "zero session on logout"
+    },
+    {
+      "case": "manager:call_register:0:1:False",
+      "before": {
+        "active": [],
+        "calls": [
+          [
+            "register",
+            "alice",
+            "secret"
+          ]
+        ],
+        "recorded": [],
+        "return": {
+          "body": {
+            "body": 0,
+            "code": 0
+          },
+          "code": 4
+        }
+      },
+      "after": {
+        "active": [],
+        "calls": [
+          [
+            "register",
+            "alice",
+            "secret"
+          ]
+        ],
+        "recorded": [],
+        "return": {
+          "body": {
+            "account": "alice",
+            "session": 0,
+            "storage": true
+          },
+          "code": 0
+        }
+      },
+      "reason": "zero session on registration"
+    },
+    {
+      "case": "manager:call_register:0:1:True",
+      "before": {
+        "active": [
+          "alice"
+        ],
+        "calls": [
+          [
+            "register",
+            "alice",
+            "secret"
+          ]
+        ],
+        "recorded": [],
+        "return": {
+          "body": {
+            "body": 0,
+            "code": 0
+          },
+          "code": 4
+        }
+      },
+      "after": {
+        "active": [
+          "alice"
+        ],
+        "calls": [
+          [
+            "register",
+            "alice",
+            "secret"
+          ]
+        ],
+        "recorded": [],
+        "return": {
+          "body": {
+            "account": "alice",
+            "session": 0,
+            "storage": true
+          },
+          "code": 0
+        }
+      },
+      "reason": "zero session on registration"
+    },
+    {
+      "case": "manager:register:0:1:False",
+      "before": {
+        "active": [],
+        "calls": [
+          [
+            "register",
+            "alice",
+            "encoded_secret"
+          ]
+        ],
+        "recorded": [
+          {
+            "body": {
+              "body": 0,
+              "code": 0
+            },
+            "code": 4
+          }
+        ],
+        "return": null
+      },
+      "after": {
+        "active": [
+          "alice"
+        ],
+        "calls": [
+          [
+            "register",
+            "alice",
+            "encoded_secret"
+          ]
+        ],
+        "recorded": [],
+        "return": {
+          "account": "alice",
+          "session": 0,
+          "storage": true
+        }
+      },
+      "reason": "zero session on registration"
+    },
+    {
+      "case": "manager:register:9:0:False",
+      "before": {
+        "active": [],
+        "calls": [
+          [
+            "register",
+            "alice",
+            "encoded_secret"
+          ]
+        ],
+        "exception_type": "TypeError",
+        "recorded": []
+      },
+      "after": {
+        "active": [],
+        "calls": [
+          [
+            "register",
+            "alice",
+            "encoded_secret"
+          ]
+        ],
+        "recorded": [
+          {
+            "body": {
+              "body": null,
+              "code": 9
+            },
+            "code": 4
+          }
+        ],
+        "return": null
+      },
+      "reason": "invalid OperationException constructor"
+    },
+    {
+      "case": "manager:register:9:1:False",
+      "before": {
+        "active": [],
+        "calls": [
+          [
+            "register",
+            "alice",
+            "encoded_secret"
+          ]
+        ],
+        "exception_type": "TypeError",
+        "recorded": []
+      },
+      "after": {
+        "active": [],
+        "calls": [
+          [
+            "register",
+            "alice",
+            "encoded_secret"
+          ]
+        ],
+        "recorded": [
+          {
+            "body": {
+              "body": 0,
+              "code": 9
+            },
+            "code": 4
+          }
+        ],
+        "return": null
+      },
+      "reason": "invalid OperationException constructor"
+    },
+    {
+      "case": "manager:register:9:2:False",
+      "before": {
+        "active": [],
+        "calls": [
+          [
+            "register",
+            "alice",
+            "encoded_secret"
+          ]
+        ],
+        "exception_type": "TypeError",
+        "recorded": []
+      },
+      "after": {
+        "active": [],
+        "calls": [
+          [
+            "register",
+            "alice",
+            "encoded_secret"
+          ]
+        ],
+        "recorded": [
+          {
+            "body": {
+              "body": 7,
+              "code": 9
+            },
+            "code": 4
+          }
+        ],
+        "return": null
+      },
+      "reason": "invalid OperationException constructor"
+    },
+    {
+      "case": "manager:register:9:3:False",
+      "before": {
+        "active": [],
+        "calls": [
+          [
+            "register",
+            "alice",
+            "encoded_secret"
+          ]
+        ],
+        "exception_type": "TypeError",
+        "recorded": []
+      },
+      "after": {
+        "active": [],
+        "calls": [
+          [
+            "register",
+            "alice",
+            "encoded_secret"
+          ]
+        ],
+        "recorded": [
+          {
+            "body": {
+              "body": 1.5,
+              "code": 9
+            },
+            "code": 4
+          }
+        ],
+        "return": null
+      },
+      "reason": "invalid OperationException constructor"
+    },
+    {
+      "case": "manager:register:9:4:False",
+      "before": {
+        "active": [],
+        "calls": [
+          [
+            "register",
+            "alice",
+            "encoded_secret"
+          ]
+        ],
+        "exception_type": "TypeError",
+        "recorded": []
+      },
+      "after": {
+        "active": [],
+        "calls": [
+          [
+            "register",
+            "alice",
+            "encoded_secret"
+          ]
+        ],
+        "recorded": [
+          {
+            "body": {
+              "body": "body",
+              "code": 9
+            },
+            "code": 4
+          }
+        ],
+        "return": null
+      },
+      "reason": "invalid OperationException constructor"
+    },
+    {
+      "case": "manager:register:9:5:False",
+      "before": {
+        "active": [],
+        "calls": [
+          [
+            "register",
+            "alice",
+            "encoded_secret"
+          ]
+        ],
+        "exception_type": "TypeError",
+        "recorded": []
+      },
+      "after": {
+        "active": [],
+        "calls": [
+          [
+            "register",
+            "alice",
+            "encoded_secret"
+          ]
+        ],
+        "recorded": [
+          {
+            "body": {
+              "body": {
+                "body": null,
+                "code": 2
+              },
+              "code": 9
+            },
+            "code": 4
+          }
+        ],
+        "return": null
+      },
+      "reason": "invalid OperationException constructor"
+    }
+  ],
+  "baseline_preparation": [
+    "call_register indentation",
+    "missing random import for object construction"
+  ],
+  "difference_reasons": {
+    "zero session on logout": 15,
+    "zero session on registration": 3,
+    "invalid OperationException constructor": 6
+  }
+}
